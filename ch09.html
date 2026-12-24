@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ch 9 Groups and Teams｜管理學複習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f6; --surface:#ffffff; --ink:#14201e; --muted:#4e5f5b; --line:#d3dedb;
+  --accent:#0d6b63; --accent-ink:#ffffff; --accent-soft:#e1f0ee;
+  --good:#1b7a45; --good-soft:#e2f3e8; --bad:#b0352b; --bad-soft:#f9e6e3; --warn:#8a5a00; --warn-soft:#fbf1da;
+  --font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --font-head:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0f1816; --surface:#16211f; --ink:#e6efed; --muted:#9fb0ac; --line:#2a3a37;
+    --accent:#4fc2b6; --accent-ink:#06201d; --accent-soft:#183531;
+    --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c; --warn:#e8bd6a; --warn-soft:#33290f;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--font-head);text-wrap:balance;line-height:1.35;margin:0}
+h1{font-size:28px}
+h2{font-size:22px}
+h3{font-size:17px}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header.wrap{padding-top:22px;padding-bottom:16px}
+.back{display:inline-block;font-size:14px;margin-bottom:10px;text-decoration:none}
+.back:hover{text-decoration:underline}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.sub{color:var(--muted);margin-top:6px;font-size:15px}
+.banner{margin-top:14px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:14px}
+.banner.gen{border-left-color:var(--warn);background:var(--warn-soft)}
+.route{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.route li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.route .n{flex:none;width:22px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.route a{color:inherit;text-decoration:none;font-weight:500}
+.route a:hover{text-decoration:underline}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+nav.chips .in{display:flex;gap:6px;max-width:720px;margin:0 auto;width:100%}
+nav.chips a{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--surface)}
+nav.chips a:hover{border-color:var(--accent);color:var(--accent)}
+section.block{padding:30px 0 6px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+/* terms */
+.tlist{margin-top:14px;border-top:1px solid var(--line)}
+.term{border-bottom:1px solid var(--line);padding:14px 0}
+.thead{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;width:100%;text-align:left;background:none;border:0;padding:0;cursor:default}
+.recall .thead{cursor:pointer}
+.en{font-weight:700;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.badge{font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:0 8px;line-height:20px;white-space:nowrap;margin-top:2px}
+.badge.sup{border-color:var(--warn);color:var(--warn)}
+.tbody{margin-top:6px}
+.tbody p{margin-top:4px}
+.tbody p.li{padding-left:1.1em;text-indent:-1.1em}
+.tbody .ex{color:var(--muted);font-size:15px;margin-top:8px}
+.tbody .kp{font-size:14px;margin-top:8px;color:var(--ink);background:var(--accent-soft);padding:6px 10px;border-radius:6px}
+.recall .tbody{display:none}
+.recall .term.open .tbody{display:block}
+.tools{display:flex;gap:6px;margin-top:8px}
+.mk{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.mk[aria-pressed="true"]{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);font-weight:700}
+/* compare */
+.cmp{margin-top:20px}
+.cmp h3{margin-bottom:8px}
+.cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.cmpt th{background:var(--accent-soft);font-weight:700}
+.cmpt th.rh{width:24%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt td{background:var(--surface)}
+.cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
+/* quiz */
+.qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.qbar>div{height:100%;background:var(--accent);transition:width .2s}
+.qtext{font-size:18px;font-weight:500;margin-top:18px;line-height:1.55}
+.opts{margin-top:14px;display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:11px 12px;min-height:48px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .l{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.right .l{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .l{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default;color:inherit}
+.fb{margin-top:14px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:15px}
+.fb b.ok{color:var(--good)} .fb b.no{color:var(--bad)}
+.result .big{font-family:var(--font-head);font-size:30px;margin-top:10px}
+.wlist{margin-top:14px;border-top:1px solid var(--line)}
+.wlist .w{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wlist .w .qq{font-weight:500}
+.wlist .w .aa{color:var(--good);margin-top:2px}
+.wlist .w .tt{color:var(--muted);font-size:14px;margin-top:4px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+ul.gaps{margin:10px 0 0;padding-left:1.2em}
+ul.gaps li{margin-top:6px}
+footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:10px}
+.pn a{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px;min-height:56px}
+.pn a:hover{border-color:var(--accent)}
+.pn a small{display:block;color:var(--muted)}
+.pn a.r{text-align:right}
+@media (max-width:420px){h1{font-size:25px}.qtext{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="wrap" id="top">
+<a class="back" href="./">← 總目錄</a>
+<div class="eyebrow">Chapter 9</div>
+<h1>Groups and Teams</h1>
+<p class="sub">團體與團隊：團體發展五階段、從眾、社會性閒散、工作團隊</p>
+<div class="banner">這一章整理自你上傳的課本照片（〈管理學複習講義〉）。標「補充」的部分不在課本頁面內，考前請以課本與老師講義為準。</div>
+<ol class="route">
+  <li><span class="n">1</span><a href="#terms">先看 13 個名詞的說明</a></li>
+  <li><span class="n">2</span><a href="#compare">看易混淆比較</a></li>
+  <li><span class="n">3</span><a href="#quiz">英文測驗 8 題，看弱點名詞</a></li>
+</ol>
+</header>
+<nav class="chips" aria-label="頁面導覽"><div class="in"><a href="#terms">名詞</a><a href="#compare">易混淆</a><a href="#quiz">測驗</a><a href="#gaps">資料說明</a></div></nav>
+<main class="wrap">
+
+<section class="block" id="terms" aria-labelledby="terms-h">
+<h2 id="terms-h">1　名詞說明</h2>
+<p class="sub">名詞用英文，說明用中文。先讀懂，再去做下面的英文測驗。</p>
+<div class="ctl">
+  <button class="btn" id="recall" type="button" aria-pressed="false">遮住說明（自我測驗）</button>
+  <button class="btn" id="onlyunk" type="button" aria-pressed="false">只看標「不熟」的</button>
+</div>
+<p class="note" id="tnote">點名詞下方的「不熟」可以標記；標記只存在這支手機或這台電腦的瀏覽器。</p>
+<div class="tlist" id="tlist"></div>
+</section>
+
+<section class="block" id="compare" aria-labelledby="compare-h"><h2 id="compare-h">2　易混淆比較</h2><p class="sub">最容易寫反的名詞，並排看。</p><div class="cmp"><h3>work group ／ work team</h3><table class="cmpt"><tr><th class="rh"></th><th>work group</th><th>work team</th></tr><tr><th class="rh" scope="row">目標</th><td>分享資訊、做決策來幫助每個成員</td><td>針對特定共同目標密集工作</td></tr><tr><th class="rh" scope="row">課責</th><td>個人課責</td><td>個人與相互課責</td></tr><tr><th class="rh" scope="row">綜效</th><td>中性（有時為負）</td><td>正向綜效</td></tr></table></div><div class="cmp"><h3>五階段模型的順序</h3><table class="cmpt"><tr><th class="rh"></th><th>發生什麼事</th></tr><tr><th class="rh" scope="row">Forming</th><td>不確定，摸索可被接受的行為</td></tr><tr><th class="rh" scope="row">Storming</th><td>衝突，抗拒團體對個人的控制</td></tr><tr><th class="rh" scope="row">Norming</th><td>建立親密關係與共同規範</td></tr><tr><th class="rh" scope="row">Performing</th><td>團體完全能運作，專注任務</td></tr><tr><th class="rh" scope="row">Adjourning</th><td>臨時性團體準備解散</td></tr></table><p class="cn">長期工作團體的最後一個階段是 Performing；Adjourning 是臨時性團體的最後階段。</p></div></section>
+
+<section class="block" id="quiz" aria-labelledby="quiz-h">
+<h2 id="quiz-h">3　英文測驗</h2>
+<p class="sub">題目是英文，答完用中文解釋。最後會列出你的弱點名詞。</p>
+<div id="qbox"></div>
+</section>
+
+<section class="block" id="gaps" aria-labelledby="gaps-h">
+<h2 id="gaps-h">資料說明</h2>
+<ul class="gaps"><li>五階段模型的五個定義頁不在課本照片裡（講義已標「補充」）；Asch、work team、social loafing 整理自課本照片。</li><li>標「補充」的名詞是我加上的一般教材內容，期中考沒有直接考到。</li></ul>
+
+</section>
+</main>
+<footer class="wrap">
+<div class="pn"><a class="l" href="ch08.html"><small>上一章</small>Ch 8　Managing Change and Stress</a><a class="r" href="ch10.html"><small>下一章</small>Ch 10　Organizational Behavior: Individuals</a></div>
+<p style="margin-top:18px">管理學複習 · 內容整理自課本與期中考範圍，考前請以課本與老師講義為準。</p>
+</footer>
+<script>
+const D={"id": "ch09", "terms": [{"en": "group", "zh": "兩個或以上、彼此互動且互相依賴，為了達成特定目標而聚在一起的人。分成 formal groups（正式團體：由組織指派）與 informal groups（非正式團體：自然形成的社交關係）。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "roles and norms", "zh": "• role（角色）：在社會單位中，被期待的一組行為模式\n• norms（規範）：團體成員共同接受的標準或期望", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "group cohesiveness", "zh": "團體成員被彼此吸引、並願意留在團體內的程度。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "Forming", "zh": "成員對團體的目的、結構與領導感到不確定，摸索可被接受的行為。（補充，定義頁不在課本照片中）", "ex": "", "key": "順序：Forming → Storming → Norming → Performing → Adjourning。", "mid": "", "tag": ""}, {"en": "Storming", "zh": "成員之間出現衝突，抗拒團體對個人的控制（補充）。這個階段結束時，會出現較明確的領導層級與方向共識。", "ex": "", "key": "順序：Forming → Storming → Norming → Performing → Adjourning。", "mid": "", "tag": ""}, {"en": "Norming", "zh": "成員建立親密關係，團體有強烈的認同感與同袍情誼；當團體結構穩固、成員接受同一套行為規範（norms）時，這個階段結束。", "ex": "", "key": "順序：Forming → Storming → Norming → Performing → Adjourning。", "mid": "", "tag": ""}, {"en": "Performing", "zh": "團體結構已就位並被成員接受，成員的精力從彼此認識轉到完成團體任務，團體完全能運作；是長期工作團體的最後階段。", "ex": "", "key": "長期團體以 Performing 為終點。", "mid": "", "tag": ""}, {"en": "Adjourning", "zh": "臨時性團體的最後階段，團體準備解散。", "ex": "", "key": "只有臨時團體才會走到 Adjourning。", "mid": "", "tag": ""}, {"en": "Asch conformity study", "zh": "研究問題：想被團體接受的欲望，會不會讓人順從團體規範（conformity，從眾）？團體施加的壓力，強到足以改變成員的態度與行為嗎？書上說，答案似乎是「會」。\n實驗設計：7 到 8 人一組，比較兩張卡片：一張有一條線，另一張有三條長短不同的線，其中一條與單線相同；每位成員大聲說出哪一條相同。\n基準線：一般情況下，受試者的錯誤率不到 1%。\n關鍵操作：如果其他成員開始給錯誤答案，不知情的受試者會不會改變答案去配合他們？\n實驗結果的數字：講義沒有收錄，請對照課本。", "ex": "", "key": "Asch 研究對應的是 conformity（從眾）與團體壓力；對照基準是錯誤率低於 1%。", "mid": "", "tag": ""}, {"en": "work team (vs work group)", "zh": "work teams（工作團隊）：成員針對特定的共同目標密集工作，運用正向綜效、個人與相互課責，以及互補技能。\n對照 work groups（工作團體）：目標＝分享資訊；綜效＝中性，有時為負；課責＝個人；技能＝隨機且多樣。", "ex": "", "key": "用四個構面記：目標、綜效、課責、技能。團隊＝集體績效、正向綜效、個人與相互課責、互補技能。", "mid": "", "tag": ""}, {"en": "social loafing", "zh": "個人在集體工作時，比單獨工作時付出較少努力的傾向。\n團體規模：小團體（5–7 人）較擅長更快完成任務、釐清該做什麼、把事情做完；大團體的缺點之一，是每位成員的個人生產力會隨團體變大而下降。\n成因：責任分散（dispersion of responsibility）鼓勵個人偷懶；當團體成果無法歸因於任何單一個人、個人貢獻又無法衡量時，成員容易變成搭便車者（free riders）。", "ex": "", "key": "兩個關鍵詞是「責任分散」與「個人貢獻無法衡量」；對策是讓每個人的貢獻可以被辨識與衡量（補充）。", "mid": "", "tag": ""}, {"en": "types of teams", "zh": "常見的團隊類型：\n• problem-solving team（問題解決團隊）\n• self-managed work team（自我管理團隊）\n• cross-functional team（跨功能團隊）\n• virtual team（虛擬團隊：用科技連結分散各地的成員）", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "characteristics of effective teams", "zh": "有效團隊的特徵：clear goals、relevant skills、mutual trust、unified commitment、good communication、negotiating skills、appropriate leadership、internal and external support。", "ex": "", "key": "", "mid": "", "tag": "補充"}], "quiz": [{"q": "Which stage is the last stage of a long-term work group in the five stages of group development?", "o": ["Storming", "Adjourning", "Norming", "Performing"], "a": 3, "why": "順序是 Forming → Storming → Norming → Performing → Adjourning。長期工作團體以 Performing 為終點，只有臨時團體才會走到 Adjourning。", "k": ""}, {"q": "Compared with a work group, a work team is characterized by:", "o": ["Random and varied skills", "Positive synergy and both individual and mutual accountability", "Neutral synergy and individual accountability", "Sharing information as its main goal"], "a": 1, "why": "工作團隊：目標＝集體績效、綜效＝正向、課責＝個人與相互、技能＝互補。其他三項都是 work group 的特徵（分享資訊、綜效中性、隨機且多樣的技能）。", "k": ""}, {"q": "Which situation is most likely to produce social loafing?", "o": ["A group result that cannot be traced to any one person, with individual effort hard to measure", "Members whose skills complement one another", "A small group of five to seven members", "Each member’s contribution is measured and reported"], "a": 0, "why": "責任分散會鼓勵個人偷懶：當團體成果無法歸因於任何單一個人、個人貢獻又無法衡量時，成員容易變成搭便車者（free riders）。", "k": ""}, {"q": "In the five-stage model of group development, the stage in which members show conflict and resist the control of the group is ______.", "o": ["forming", "performing", "storming", "norming"], "a": 2, "why": "Storming 階段，成員之間出現衝突，並抗拒團體對個人的控制。", "k": "Storming"}, {"q": "The stage in which members develop close relationships and a strong group identity is ______.", "o": ["norming", "forming", "storming", "adjourning"], "a": 0, "why": "Norming 階段，團體建立凝聚力，成員接受共同的行為規範。", "k": "Norming"}, {"q": "The Asch studies were about ______.", "o": ["groupthink", "team building", "social loafing", "conformity to group norms"], "a": 3, "why": "Asch 研究的問題是：想被團體接受的欲望，會不會讓人順從團體規範（conformity）。", "k": "Asch conformity study"}, {"q": "A tendency for individuals to put in less effort when working collectively than when working alone is called ______.", "o": ["groupthink", "cohesiveness", "social loafing", "conformity"], "a": 2, "why": "social loafing＝集體工作時，個人比單獨工作時付出較少努力。", "k": "social loafing"}, {"q": "A team whose members are geographically dispersed and linked by technology is a ______ team.", "o": ["virtual", "self-managed", "cross-functional", "problem-solving"], "a": 0, "why": "virtual team 用科技連結分散各地的成員。", "k": "types of teams"}]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const MK='mgmt-marks-'+D.id;
+let marks=store.get(MK)||{};
+let recall=false, onlyUnk=false;
+
+/* ---- terms ---- */
+function para(txt){
+  return txt.split('\n').map(s=>/^[•·]/.test(s)||/^\d+\./.test(s)?`<p class="li">${esc(s)}</p>`:`<p>${esc(s)}</p>`).join('');
+}
+function renderTerms(){
+  const el=$('tlist'); let n=0;
+  el.className='tlist'+(recall?' recall':'');
+  el.innerHTML=D.terms.map((t,i)=>{
+    if(onlyUnk && !marks[i]) return '';
+    n++;
+    return `<article class="term" id="t${i}" data-i="${i}">
+      <button class="thead" type="button" aria-expanded="${recall?'false':'true'}"><span class="en">${esc(t.en)}</span>${t.mid?`<span class="badge">期中考 ${esc(t.mid)}</span>`:''}${t.tag?`<span class="badge sup">${esc(t.tag)}</span>`:''}</button>
+      <div class="tbody">${para(t.zh)}${t.ex?`<p class="ex">${esc(t.ex)}</p>`:''}${t.key?`<p class="kp">考點：${esc(t.key)}</p>`:''}</div>
+      <div class="tools"><button class="mk" type="button" data-mk="${i}" aria-pressed="${marks[i]?'true':'false'}">${marks[i]?'不熟（已標）':'不熟'}</button></div>
+    </article>`;
+  }).join('');
+  if(!n) el.innerHTML='<p class="note" style="padding:14px 0">目前沒有標「不熟」的名詞。</p>';
+}
+$('tlist').addEventListener('click',e=>{
+  const mk=e.target.closest('[data-mk]');
+  if(mk){const i=mk.dataset.mk; marks[i]=!marks[i]; if(!marks[i]) delete marks[i]; store.set(MK,marks); renderTerms(); return;}
+  const h=e.target.closest('.thead');
+  if(h && recall){const a=h.closest('.term'); a.classList.toggle('open'); h.setAttribute('aria-expanded',a.classList.contains('open'));}
+});
+$('recall').addEventListener('click',e=>{recall=!recall; e.currentTarget.setAttribute('aria-pressed',recall); renderTerms();});
+$('onlyunk').addEventListener('click',e=>{onlyUnk=!onlyUnk; e.currentTarget.setAttribute('aria-pressed',onlyUnk); renderTerms();});
+renderTerms();
+
+/* ---- quiz ---- */
+const L=['A','B','C','D'];
+let order=[...D.quiz.keys()], pos=0, locked=false, wrongSet=[], right=0, results={};
+function termFor(k){ if(!k) return null; const t=D.terms.find(x=>x.en===k); return t||null; }
+function renderQ(){
+  const box=$('qbox');
+  if(pos>=order.length){ return renderResult(); }
+  const q=D.quiz[order[pos]]; locked=false;
+  box.innerHTML=`<div class="qprog"><span>第 ${pos+1} / ${order.length} 題</span><span>答對 ${right}</span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${order.length}" aria-valuenow="${pos}"><div style="width:${pos/order.length*100}%"></div></div>
+  <p class="qtext" id="qtext">${esc(q.q)}</p>
+  <div class="opts" role="group" aria-labelledby="qtext">${q.o.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><span class="l">${L[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+  <div id="fbbox" aria-live="polite"></div>`;
+}
+function pick(i){
+  if(locked) return; locked=true;
+  const qi=order[pos], q=D.quiz[qi], ok=(i===q.a);
+  document.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true; if(j===q.a) b.classList.add('right'); else if(j===i) b.classList.add('wrong');});
+  if(ok) right++; else if(!wrongSet.includes(qi)) wrongSet.push(qi);
+  results[qi]=ok;
+  const last=(pos===order.length-1);
+  $('fbbox').innerHTML=`<div class="fb"><b class="${ok?'ok':'no'}">${ok?'答對了。':'答錯了。'}</b> 正確答案是 ${L[q.a]}。${esc(q.why)}</div><div class="ctl"><button class="btn primary" id="nextq" type="button">${last?'看結果':'下一題'}</button></div>`;
+  $('nextq').focus();
+}
+$('qbox').addEventListener('click',e=>{
+  const o=e.target.closest('.opt'); if(o){pick(+o.dataset.i); return;}
+  if(e.target.id==='nextq'){pos++; renderQ(); $('quiz').scrollIntoView({block:'start'}); return;}
+  if(e.target.id==='again'){order=[...D.quiz.keys()]; pos=0; right=0; wrongSet=[]; results={}; renderQ(); return;}
+  if(e.target.id==='retry'){order=[...wrongSet]; wrongSet=[]; pos=0; right=0; renderQ(); return;}
+});
+function renderResult(){
+  const total=order.length;
+  const wrongNow=order.filter(i=>results[i]===false);
+  let html=`<div class="result"><div class="qprog"><span>完成</span><span></span></div><div class="big">${right} / ${total}</div>
+  <p class="sub">${wrongNow.length?`有 ${wrongNow.length} 題答錯，下面列出題目與要回頭看的名詞。`:'全對。可以去下一章，或回到名詞區用「遮住說明」自我測驗。'}</p>`;
+  if(wrongNow.length){
+    html+='<div class="wlist">'+wrongNow.map(i=>{
+      const q=D.quiz[i], t=termFor(q.k);
+      const first=t?t.zh.split('\n')[0]:'';
+      return `<div class="w"><div class="qq">${esc(q.q)}</div><div class="aa">正確：${L[q.a]}　${esc(q.o[q.a])}</div>${t?`<div class="tt">回頭看：<a href="#t${D.terms.indexOf(t)}">${esc(t.en)}</a>　${esc(first)}</div>`:''}</div>`;
+    }).join('')+'</div>';
+  }
+  html+=`<div class="ctl">${wrongNow.length?'<button class="btn primary" id="retry" type="button">只重做答錯的</button>':''}<button class="btn" id="again" type="button">全部重做</button></div></div>`;
+  $('qbox').innerHTML=html;
+}
+renderQ();
+</script>
+</body>
+</html>

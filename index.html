@@ -3,843 +3,167 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>管理學複習</title>
-<meta name="claude:search" content="管理學複習互動網頁，整理組織與人資、團隊、個人行為、激勵、領導、溝通、控制七個主題。內含英文名詞卡、四個可操作的圖（Herzberg 拖曳分類、歸因理論、期望理論、控制類型）、易混淆名詞比較，以及 25 題英文選擇題與弱點主題統整。手機優先，單一主色，簡潔版面，不需登入。也可稱為複習講義、flashcards 或模擬測驗。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<meta name="robots" content="noindex,nofollow">
+<title>管理學複習｜總目錄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
 <style>
-/* 版面：單欄 720px，用細線分隔，不用滿版卡片。主色只有一個（青綠），對錯回饋用語意色。 */
 :root{
   --bg:#f4f7f6; --surface:#ffffff; --ink:#14201e; --muted:#4e5f5b; --line:#d3dedb;
   --accent:#0d6b63; --accent-ink:#ffffff; --accent-soft:#e1f0ee;
-  --good:#1b7a45; --good-soft:#e2f3e8; --bad:#b0352b; --bad-soft:#f9e6e3;
+  --good:#1b7a45; --good-soft:#e2f3e8; --bad:#b0352b; --bad-soft:#f9e6e3; --warn:#8a5a00; --warn-soft:#fbf1da;
   --font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   --font-head:"Noto Serif TC","Songti TC","PMingLiU",serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
+  :root{
     --bg:#0f1816; --surface:#16211f; --ink:#e6efed; --muted:#9fb0ac; --line:#2a3a37;
     --accent:#4fc2b6; --accent-ink:#06201d; --accent-soft:#183531;
-    --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c;
+    --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c; --warn:#e8bd6a; --warn-soft:#33290f;
     color-scheme:dark;
   }
-}
-:root[data-theme="dark"]{
-  --bg:#0f1816; --surface:#16211f; --ink:#e6efed; --muted:#9fb0ac; --line:#2a3a37;
-  --accent:#4fc2b6; --accent-ink:#06201d; --accent-soft:#183531;
-  --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c;
-  color-scheme:dark;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
 h1,h2,h3{font-family:var(--font-head);text-wrap:balance;line-height:1.35;margin:0}
+h1{font-size:28px}
 h2{font-size:22px}
 h3{font-size:17px}
 p{margin:0}
+a{color:var(--accent)}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
-</style>
-</head>
-<body>
-
-<header class="wrap" id="top">
-<style>
-header{padding-top:28px;padding-bottom:20px}
-header h1{font-size:30px}
-header .lead{color:var(--muted);margin-top:8px}
-.route{margin:18px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
-.route li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+header.wrap{padding-top:22px;padding-bottom:16px}
+.back{display:inline-block;font-size:14px;margin-bottom:10px;text-decoration:none}
+.back:hover{text-decoration:underline}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.sub{color:var(--muted);margin-top:6px;font-size:15px}
+.banner{margin-top:14px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:14px}
+.banner.gen{border-left-color:var(--warn);background:var(--warn-soft)}
+.route{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.route li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
 .route .n{flex:none;width:22px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
-.route .m{flex:none;margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .route a{color:inherit;text-decoration:none;font-weight:500}
 .route a:hover{text-decoration:underline}
-.note{margin-top:14px;font-size:14px;color:var(--muted)}
-</style>
-<h1>管理學複習</h1>
-<p class="lead">七個主題、四張可以操作的圖、25 題英文選擇題。跟著下面的路線走，約 20 分鐘可以抓到重點，並看出自己哪裡不熟。</p>
-<ol class="route">
-  <li><span class="n">1</span><a href="#topics">看七個主題的範圍</a><span class="m">2 分</span></li>
-  <li><span class="n">2</span><a href="#cards">翻名詞卡，把不熟的標起來</a><span class="m">8 分</span></li>
-  <li><span class="n">3</span><a href="#labs">玩四張互動圖</a><span class="m">4 分</span></li>
-  <li><span class="n">4</span><a href="#compare">看易混淆比較</a><span class="m">2 分</span></li>
-  <li><span class="n">5</span><a href="#quiz">做 25 題測驗，看弱點主題</a><span class="m">4 分</span></li>
-</ol>
-<p class="note">內容整理自〈管理學複習講義〉。標示「補充」的部分不在課本頁面內，考前請以課本與老師講義為準。</p>
-</header>
-
-<nav class="wrap" id="nav" aria-label="頁面導覽">
-<style>
-#nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:8px;padding-bottom:8px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap;max-width:none}
-#nav .in{display:flex;gap:6px;max-width:720px;margin:0 auto;width:100%}
-#nav a{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--surface)}
-#nav a:hover{border-color:var(--accent);color:var(--accent)}
-</style>
-<div class="in">
-<a href="#topics">主題</a><a href="#cards">名詞卡</a><a href="#labs">互動圖</a><a href="#compare">易混淆</a><a href="#quiz">測驗</a><a href="#gaps">資料說明</a>
-</div>
-</nav>
-
-<main class="wrap">
-
-<section id="topics" aria-labelledby="topics-h">
-<style>
-section.block{padding:32px 0 8px}
-section.block > .sub{color:var(--muted);margin-top:6px;font-size:15px}
-.trow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 0;cursor:pointer;min-height:64px}
-.trow:hover .tname{color:var(--accent)}
-.tlist{margin-top:14px;border-top:1px solid var(--line)}
-.tnum{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
-.tmain{flex:1;min-width:0}
-.tname{font-weight:700}
-.tsub{font-size:14px;color:var(--muted)}
-.tstat{flex:none;text-align:right;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.5}
-.tstat b{color:var(--bad);font-weight:700}
-.tstat .ok{color:var(--muted)}
-.hint{font-size:14px;color:var(--muted);margin-top:10px}
-</style>
-<h2 id="topics-h">七個主題</h2>
-<p class="sub">點一個主題，直接跳到那個主題的名詞卡。右邊會顯示你標了幾張「不熟」，以及測驗答錯幾題。</p>
-<div class="tlist" id="tlist"></div>
-</section>
-
-<section class="block" id="cards" aria-labelledby="cards-h">
-<style>
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.chip-f{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer;min-height:36px}
-.chip-f[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.fc{display:block;width:100%;color:var(--ink);margin-top:14px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;min-height:280px;cursor:pointer}
-.fc:hover{border-color:var(--accent)}
-.fc .tag{font-size:13px;color:var(--accent);font-weight:700}
-.fc .term{font-size:26px;font-weight:700;line-height:1.35;margin-top:10px;overflow-wrap:anywhere}
-.fc .tap{margin-top:24px;font-size:14px;color:var(--muted)}
-.fc .sec{margin-top:14px}
-.fc .sec:first-of-type{margin-top:10px}
-.fc .lab{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em}
-.fc .sec p{margin-top:2px;overflow-wrap:anywhere}
-.fc .back-term{font-size:15px;font-weight:700;color:var(--muted);overflow-wrap:anywhere}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
-.ctl .pos{margin-left:auto;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+nav.chips .in{display:flex;gap:6px;max-width:720px;margin:0 auto;width:100%}
+nav.chips a{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--surface)}
+nav.chips a:hover{border-color:var(--accent);color:var(--accent)}
+section.block{padding:30px 0 6px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
 .btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
-.btn.unk{border-color:var(--bad);color:var(--bad)}
-.btn.unk.on{background:var(--bad);color:var(--surface)}
-.btn.knw{border-color:var(--good);color:var(--good)}
-.btn.knw.on{background:var(--good);color:var(--surface)}
-.btn[disabled]{opacity:.45;cursor:default}
-.empty{margin-top:14px;padding:20px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
-</style>
-<h2 id="cards-h">名詞卡</h2>
-<p class="sub">正面是英文，點一下翻面看中文說明、例子和考點。翻完後按「不熟」或「熟了」，不熟的會被記在主題清單上。</p>
-<div class="chips" id="filters" role="group" aria-label="名詞卡篩選"></div>
-<div class="fc" id="fc" role="button" tabindex="0" aria-live="polite"></div>
-<div class="ctl" id="fc-ctl">
-  <button class="btn unk" id="b-unk" type="button">不熟</button>
-  <button class="btn knw" id="b-knw" type="button">熟了</button>
-  <button class="btn" id="b-prev" type="button">上一張</button>
-  <button class="btn primary" id="b-next" type="button">下一張</button>
-  <span class="pos" id="pos"></span>
-</div>
-<div class="ctl"><button class="btn" id="b-reset" type="button">清除全部標記</button></div>
-</section>
-
-<section class="block" id="labs" aria-labelledby="labs-h">
-<style>
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tab{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 12px;min-height:44px;cursor:pointer;font-size:15px}
-.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
-.panel{margin-top:14px;border-top:1px solid var(--line);padding-top:16px}
-.panel h3{margin-bottom:6px}
-.panel .how{color:var(--muted);font-size:15px;margin-bottom:12px}
-.msg{min-height:3.4em;margin-top:12px;font-size:15px}
-.msg.good{color:var(--good)}
-.msg.bad{color:var(--bad)}
-.zones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.zone{border:1.5px dashed var(--line);border-radius:10px;padding:10px;min-height:150px;background:var(--surface);cursor:pointer}
-.zone.over{border-color:var(--accent);background:var(--accent-soft)}
-.zone h4{margin:0 0 2px;font-size:15px}
-.zone .zs{font-size:13px;color:var(--muted);margin-bottom:8px}
-.zlist{display:flex;flex-wrap:wrap;gap:6px}
-.pool{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;min-height:44px}
-.chip{border:1px solid var(--accent);background:var(--surface);color:var(--ink);border-radius:8px;padding:7px 10px;cursor:grab;font-size:14px;line-height:1.4;touch-action:none;user-select:none;-webkit-user-select:none;text-align:left}
-.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
-.chip.lifting{opacity:.35}
-.chip.shake{animation:shake .35s}
-.placed{border:1px solid var(--good);background:var(--good-soft);border-radius:8px;padding:5px 8px;font-size:13px;line-height:1.4}
-.ghost{position:fixed;left:0;top:0;z-index:50;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-.stat{font-size:14px;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
-.qrow{padding:12px 0;border-bottom:1px solid var(--line)}
-.qrow .qt{font-weight:500}
-.qrow .qe{font-size:13px;color:var(--muted)}
-.seg{display:flex;gap:6px;margin-top:8px}
-.seg button{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:8px;min-height:44px;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
-.reads{font-size:14px;color:var(--muted);margin-top:6px}
-.verdict{margin-top:16px;padding:14px;border-left:4px solid var(--accent);background:var(--accent-soft)}
-.verdict .big{font-weight:700;font-size:18px}
-.kp{font-size:14px;color:var(--muted);margin-top:12px}
-.node{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 12px;font-weight:500}
-.link{padding:6px 0 6px 18px;margin-left:18px;border-left:3px solid var(--accent)}
-.link .ln{display:flex;justify-content:space-between;gap:8px;font-size:14px}
-.link .lq{font-size:13px;color:var(--muted)}
-.link input[type=range]{width:100%;accent-color:var(--accent);height:32px}
-.meter{height:14px;background:var(--line);border-radius:7px;overflow:hidden;margin-top:6px}
-.meter > div{height:100%;background:var(--accent);transition:width .15s}
-.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.flow{display:flex;align-items:stretch;gap:6px;margin-top:12px}
-.flow .fb{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:8px;padding:8px 6px;text-align:center;font-size:14px;background:var(--surface)}
-.flow .fb small{display:block;color:var(--muted);font-size:12px}
-.flow .fb.on{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
-.flow .ar{align-self:center;color:var(--muted)}
-.bigbtns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
-.bigbtns button{border:1px solid var(--line);background:var(--surface);border-radius:8px;min-height:52px;cursor:pointer;padding:6px}
-.bigbtns button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
-.detail{margin-top:14px}
-.detail .dt{font-weight:700;font-size:18px}
-.detail dl{margin:8px 0 0}
-.detail dt{font-size:13px;font-weight:700;color:var(--accent);margin-top:10px}
-.detail dd{margin:0}
-@media (max-width:420px){.zones{gap:8px}.zone{padding:8px}}
-</style>
-<h2 id="labs-h">互動圖</h2>
-<p class="sub">用手操作一次，比看文字記得牢。</p>
-<div class="tabs" role="tablist" aria-label="互動圖選擇">
-  <button class="tab" role="tab" id="t-hz" aria-selected="true" aria-controls="p-hz" type="button">Herzberg</button>
-  <button class="tab" role="tab" id="t-at" aria-selected="false" aria-controls="p-at" type="button">歸因理論</button>
-  <button class="tab" role="tab" id="t-ex" aria-selected="false" aria-controls="p-ex" type="button">期望理論</button>
-  <button class="tab" role="tab" id="t-ct" aria-selected="false" aria-controls="p-ct" type="button">控制</button>
-</div>
-
-<div class="panel" role="tabpanel" id="p-hz" aria-labelledby="t-hz">
-  <h3>Herzberg 兩因子：分類</h3>
-  <p class="how">把下面的因素拖到「激勵因子」或「保健因子」。手機也可以先點一個因素，再點要放的區塊。</p>
-  <div class="zones">
-    <div class="zone" id="z-mot" data-type="mot" tabindex="0" role="button" aria-label="放到激勵因子"><h4>激勵因子</h4><div class="zs">motivators</div><div class="zlist" id="zl-mot"></div></div>
-    <div class="zone" id="z-hyg" data-type="hyg" tabindex="0" role="button" aria-label="放到保健因子"><h4>保健因子</h4><div class="zs">hygiene factors</div><div class="zlist" id="zl-hyg"></div></div>
-  </div>
-  <div class="pool" id="hz-pool"></div>
-  <p class="msg" id="hz-msg" aria-live="polite"></p>
-  <p class="stat" id="hz-stat"></p>
-  <div class="ctl"><button class="btn" id="hz-show" type="button">直接看答案</button><button class="btn" id="hz-reset" type="button">重來</button></div>
-</div>
-
-<div class="panel" role="tabpanel" id="p-at" aria-labelledby="t-at" hidden>
-  <h3>歸因理論：內在還是外在</h3>
-  <p class="how">回答三個觀察問題，看原因會被判斷成內在歸因還是外在歸因。</p>
-  <div id="at-rows"></div>
-  <div class="presets">
-    <button class="btn" id="at-int" type="button">套用考點組合（內在）</button>
-    <button class="btn" id="at-ext" type="button">反過來（外在）</button>
-  </div>
-  <div class="verdict" id="at-verdict" aria-live="polite"></div>
-  <p class="kp">考點：低獨特性、低共識、高一致性 → 內在歸因。</p>
-</div>
-
-<div class="panel" role="tabpanel" id="p-ex" aria-labelledby="t-ex" hidden>
-  <h3>期望理論：動機從哪裡掉下來</h3>
-  <p class="how">調整 A、B、C 三個連結的強弱，看動機示意條怎麼變。</p>
-  <div class="node">individual effort 個人努力</div>
-  <div class="link"><div class="ln"><b>A　effort–performance（expectancy）</b><span id="ex-av">70%</span></div><div class="lq">我要多努力，才能達到某個績效水準？</div><input type="range" id="ex-a" min="0" max="100" step="5" value="70" aria-label="A 連結強度"></div>
-  <div class="node">individual performance 個人績效</div>
-  <div class="link"><div class="ln"><b>B　performance–reward（instrumentality）</b><span id="ex-bv">70%</span></div><div class="lq">達到績效後，我能得到什麼報酬？</div><input type="range" id="ex-b" min="0" max="100" step="5" value="70" aria-label="B 連結強度"></div>
-  <div class="node">organizational rewards 組織報酬</div>
-  <div class="link"><div class="ln"><b>C　attractiveness（valence）</b><span id="ex-cv">70%</span></div><div class="lq">我有多想要那份報酬？</div><input type="range" id="ex-c" min="0" max="100" step="5" value="70" aria-label="C 連結強度"></div>
-  <div class="node">individual goals 個人目標</div>
-  <div class="presets">
-    <button class="btn" data-p="100,100,100" type="button">三項都強</button>
-    <button class="btn" data-p="30,90,90" type="button">A 很弱</button>
-    <button class="btn" data-p="90,30,90" type="button">B 很弱</button>
-    <button class="btn" data-p="90,90,30" type="button">C 很弱</button>
-  </div>
-  <div class="verdict" aria-live="polite">
-    <div class="big" id="ex-big">動機示意：34%</div>
-    <div class="meter" role="img" id="ex-meter-lbl" aria-label="動機示意條"><div id="ex-meter"></div></div>
-    <p id="ex-weak" style="margin-top:8px"></p>
-  </div>
-  <p class="kp">考點：A＝expectancy、B＝instrumentality、C＝valence；任一環節很弱，動機就會降低（補充）。示意條把三項相乘來表示「任一環節接近 0，動機就接近 0」，這是為了看圖方便的示意（補充），不是講義列出的公式。</p>
-</div>
-
-<div class="panel" role="tabpanel" id="p-ct" aria-labelledby="t-ct" hidden>
-  <h3>控制：什麼時候發生</h3>
-  <p class="how">點選「活動前、中、後」，看對應的控制類型。</p>
-  <div class="bigbtns" id="ct-btns">
-    <button type="button" data-k="0" aria-pressed="true">活動開始前</button>
-    <button type="button" data-k="1" aria-pressed="false">活動進行中</button>
-    <button type="button" data-k="2" aria-pressed="false">活動完成後</button>
-  </div>
-  <div class="flow" aria-hidden="true">
-    <div class="fb" id="ct-f0">input<small>投入</small></div><span class="ar">→</span>
-    <div class="fb" id="ct-f1">processes<small>過程</small></div><span class="ar">→</span>
-    <div class="fb" id="ct-f2">output<small>產出</small></div>
-  </div>
-  <div class="detail" id="ct-detail" aria-live="polite"></div>
-</div>
-</section>
-
-<section class="block" id="compare" aria-labelledby="compare-h">
-<style>
+/* terms */
+.tlist{margin-top:14px;border-top:1px solid var(--line)}
+.term{border-bottom:1px solid var(--line);padding:14px 0}
+.thead{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;width:100%;text-align:left;background:none;border:0;padding:0;cursor:default}
+.recall .thead{cursor:pointer}
+.en{font-weight:700;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.badge{font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:0 8px;line-height:20px;white-space:nowrap;margin-top:2px}
+.badge.sup{border-color:var(--warn);color:var(--warn)}
+.tbody{margin-top:6px}
+.tbody p{margin-top:4px}
+.tbody p.li{padding-left:1.1em;text-indent:-1.1em}
+.tbody .ex{color:var(--muted);font-size:15px;margin-top:8px}
+.tbody .kp{font-size:14px;margin-top:8px;color:var(--ink);background:var(--accent-soft);padding:6px 10px;border-radius:6px}
+.recall .tbody{display:none}
+.recall .term.open .tbody{display:block}
+.tools{display:flex;gap:6px;margin-top:8px}
+.mk{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.mk[aria-pressed="true"]{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);font-weight:700}
+/* compare */
 .cmp{margin-top:20px}
 .cmp h3{margin-bottom:8px}
 .cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
 .cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
 .cmpt th{background:var(--accent-soft);font-weight:700}
-.cmpt th.rh{width:22%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt th.rh{width:24%;background:var(--surface);font-size:13px;color:var(--muted)}
 .cmpt td{background:var(--surface)}
 .cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
-</style>
-<h2 id="compare-h">易混淆比較</h2>
-<p class="sub">四組最容易寫反的名詞，並排看。</p>
-<div class="cmp">
-<h3>job description ／ job specification</h3>
-<table class="cmpt"><tr><th class="rh"></th><th>job description</th><th>job specification</th></tr>
-<tr><th class="rh" scope="row">是什麼</th><td>描述一份工作的書面說明。</td><td>勝任這份工作所需的最低資格的書面說明。</td></tr>
-<tr><th class="rh" scope="row">一句話</th><td>描述「工作」本身，寫工作做什麼。</td><td>描述「人」要具備什麼，寫誰才做得了。</td></tr></table>
-<p class="cn">兩者通常由 job analysis 的結果產生（補充）。</p>
-</div>
-<div class="cmp">
-<h3>reliability ／ validity</h3>
-<table class="cmpt"><tr><th class="rh"></th><th>reliability 信度</th><th>validity 效度</th></tr>
-<tr><th class="rh" scope="row">是什麼</th><td>篩選工具能一致地測量同一件事的程度。</td><td>篩選工具與某個相關效標（例如工作績效）之間經過證實的關聯。</td></tr>
-<tr><th class="rh" scope="row">一句話</th><td>量得穩不穩。</td><td>量得對不對、能不能預測績效。</td></tr></table>
-<p class="cn">例（補充）：一把每次都量出相同長度的尺，量的卻不是你要的東西，就是有信度、沒效度。信度是效度的必要條件，但不是充分條件（補充）。</p>
-</div>
-<div class="cmp">
-<h3>distributive justice ／ procedural justice</h3>
-<table class="cmpt"><tr><th class="rh"></th><th>distributive 分配公平</th><th>procedural 程序公平</th></tr>
-<tr><th class="rh" scope="row">是什麼</th><td>對報酬的數量與在個人之間的分配是否公平的知覺。</td><td>對決定報酬分配所用程序是否公平的知覺。</td></tr>
-<tr><th class="rh" scope="row">一句話</th><td>看結果：分到多少。</td><td>看過程：怎麼決定的。</td></tr></table>
-<p class="cn">例（補充）：同組兩人付出差不多，卻拿到不同分數，是分配公平的問題；不清楚成績是怎麼評的，就是程序公平的問題。</p>
-</div>
-<div class="cmp">
-<h3>transactional ／ transformational leader</h3>
-<table class="cmpt"><tr><th class="rh"></th><th>transactional 交易型</th><th>transformational 轉換型</th></tr>
-<tr><th class="rh" scope="row">怎麼領導</th><td>以社會交換引導或激勵追隨者朝既定目標前進，用獎勵換取生產力。</td><td>激勵並啟發追隨者，達成非凡的成果。</td></tr>
-<tr><th class="rh" scope="row">做法</th><td>社會交換（交易）。</td><td>①關注每位追隨者個人的關切與發展需求；②幫助追隨者用新方式看舊問題；③激發並鼓舞追隨者為團體目標付出額外努力。</td></tr></table>
-<p class="cn">兩者不該被看成對立：轉換型是建立在交易型之上，產生的員工努力與績效超過單靠交易型才有的水準。</p>
-</div>
-</section>
-
-<section class="block" id="quiz" aria-labelledby="quiz-h">
-<style>
+/* quiz */
 .qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
 .qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
-.qbar > div{height:100%;background:var(--accent)}
-.qtext{font-size:18px;font-weight:500;margin-top:16px;line-height:1.55;overflow-wrap:anywhere}
-.qtopic{font-size:13px;color:var(--accent);font-weight:700;margin-top:14px}
-.opts{display:grid;gap:8px;margin-top:14px}
-.opt{display:flex;gap:10px;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:12px;min-height:48px;cursor:pointer;overflow-wrap:anywhere}
-.opt:hover:not([disabled]){border-color:var(--accent)}
-.opt .l{flex:none;width:22px;font-weight:700;color:var(--accent)}
+.qbar>div{height:100%;background:var(--accent);transition:width .2s}
+.qtext{font-size:18px;font-weight:500;margin-top:18px;line-height:1.55}
+.opts{margin-top:14px;display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:11px 12px;min-height:48px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .l{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700}
 .opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.right .l{background:var(--good);border-color:var(--good);color:#fff}
 .opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
-.opt[disabled]{cursor:default}
-.expl{margin-top:14px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft)}
-.expl .v{font-weight:700}
-.expl .v.good{color:var(--good)}
-.expl .v.bad{color:var(--bad)}
-.score{font-size:40px;font-family:var(--font-head);font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
-.wk{width:100%;border-collapse:collapse;font-size:15px;margin-top:12px}
-.wk th,.wk td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
-.wk th{font-size:13px;color:var(--muted);font-weight:500}
-.wk .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;min-width:60px}
-.wk .bar > div{height:100%;background:var(--accent)}
-.wk .bad{color:var(--bad);font-weight:700}
-.wrongq{margin-top:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
-.wrongq .q{font-weight:500}
-</style>
-<h2 id="quiz-h">25 題英文選擇題</h2>
-<p class="sub">題目是英文，答完用中文解釋。最後會列出你的弱點主題。</p>
-<div id="qbox"></div>
-</section>
+.opt.wrong .l{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default;color:inherit}
+.fb{margin-top:14px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:15px}
+.fb b.ok{color:var(--good)} .fb b.no{color:var(--bad)}
+.result .big{font-family:var(--font-head);font-size:30px;margin-top:10px}
+.wlist{margin-top:14px;border-top:1px solid var(--line)}
+.wlist .w{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wlist .w .qq{font-weight:500}
+.wlist .w .aa{color:var(--good);margin-top:2px}
+.wlist .w .tt{color:var(--muted);font-size:14px;margin-top:4px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+ul.gaps{margin:10px 0 0;padding-left:1.2em}
+ul.gaps li{margin-top:6px}
+footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:10px}
+.pn a{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px;min-height:56px}
+.pn a:hover{border-color:var(--accent)}
+.pn a small{display:block;color:var(--muted)}
+.pn a.r{text-align:right}
+@media (max-width:420px){h1{font-size:25px}.qtext{font-size:17px}}
 
-<section class="block" id="gaps" aria-labelledby="gaps-h">
-<style>
-details.g{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-top:14px}
-details.g summary{cursor:pointer;font-weight:500;min-height:32px}
-details.g ul{margin:10px 0 0;padding-left:20px}
-details.g li{margin-top:4px}
-footer{padding:28px 0 56px;color:var(--muted);font-size:14px}
+.cl{margin-top:14px;border-top:1px solid var(--line)}
+.cr{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.cr:hover .cn1{color:var(--accent)}
+.cnum{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.cm{flex:1;min-width:0}
+.cn1{font-weight:700;font-size:17px}
+.cn2{font-size:14px;color:var(--muted)}
+.cs{flex:none;text-align:right;font-size:12px;color:var(--muted);line-height:1.6;font-variant-numeric:tabular-nums}
+.tagp{display:inline-block;font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:0 8px;line-height:20px}
+.tagp.g{border-color:var(--warn);color:var(--warn)}
+.feat{display:block;margin-top:16px;padding:14px;border:1.5px solid var(--accent);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.feat:hover{background:var(--accent-soft)}
+.feat b{font-size:18px;font-family:var(--font-head)}
+.feat span{display:block;font-size:14px;color:var(--muted);margin-top:2px}
 </style>
-<h2 id="gaps-h">資料說明</h2>
-<details class="g"><summary>講義寫明的資料缺口</summary>
-<ul>
-<li>各主題的順序依課本章節排列。</li>
-<li>Asch 實驗的結果數字，講義沒有收錄。</li>
-<li>路徑目標理論的兩類情境變數，講義沒有收錄。</li>
-<li>轉換型領導「證據」段落的最後一句被截掉，講義沒有補。</li>
-<li>Forming、Storming 的定義頁不在課本照片中，名詞卡上標「補充」。</li>
-<li>combine tasks 指向 skill variety 與 task identity 的對應，是從課本圖判讀，待對照課本確認。</li>
-</ul></details>
-<details class="g"><summary>講義沒有整理的內容</summary>
-<ul>
-<li>trust（信任）、emojis 與 emoticons。</li>
-<li>工作再設計指引中，combine tasks 以外的其他做法。</li>
-<li>McClelland 的 nPow、nAff 只列名稱與定義。</li>
-<li>社會性懈怠頁面上的團體凝聚力與大團體優點。</li>
-</ul></details>
+</head>
+<body>
+<header class="wrap" id="top">
+<h1>管理學複習</h1>
+<p class="sub">所有頁面都從這裡進去。每一章先用中文解釋英文名詞，再用英文選擇題測驗；最後有一頁期中考題與答案。不用登入。</p>
+<a class="feat" href="midterm.html"><b>期中考複習：46 題與答案</b><span>期末會有 10 題出自期中考。有每題答案；Q31–Q34 因為沒拍到沒有收錄；卷上答案和我判斷不同的題目有標出來。</span></a>
+<a class="feat" href="review.html"><b>七主題互動複習（舊版）</b><span>含 60 張名詞卡與四張互動圖（Herzberg 拖曳、歸因理論、期望理論、控制），以及 25 題測驗。</span></a>
+<div class="banner gen">章節順序是我依課本的邏輯排的，不是老師的心智圖順序（專案裡沒有心智圖）。有「依期中考補寫」標籤的章節，內容不在你上傳的課本照片裡，考前請對照課本與老師講義。</div>
+</header>
+<main class="wrap">
+<section class="block" aria-labelledby="ch-h">
+<h2 id="ch-h">章節（共 14 章）</h2>
+<div class="cl">
+<a class="cr" href="ch01.html"><span class="cnum">1</span><span class="cm"><div class="cn1">Introduction to Management</div><div class="cn2">管理概論：效率與效能、四大功能、Mintzberg 角色、Katz 技能</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">17 名詞<br>11 題<br>Q19, Q39, Q46–Q50</span></a>
+<a class="cr" href="ch02.html"><span class="cnum">2</span><span class="cm"><div class="cn1">Organizational Culture and Environment</div><div class="cn2">組織文化與環境：文化三特徵、如何學到文化、外部環境、世代</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">19 名詞<br>10 題<br>Q10–Q12, Q35, Q36</span></a>
+<a class="cr" href="ch03.html"><span class="cnum">3</span><span class="cm"><div class="cn1">Managing in a Global Environment</div><div class="cn2">全球環境：進入國外市場的方式、Hofstede 文化面向</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">18 名詞<br>10 題<br>Q28–Q30</span></a>
+<a class="cr" href="ch04.html"><span class="cnum">4</span><span class="cm"><div class="cn1">Managers as Decision Makers</div><div class="cn2">決策：八步驟、理性與有限理性、問題類型、捷思與偏誤、團體決策</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">28 名詞<br>13 題<br>Q20–Q27</span></a>
+<a class="cr" href="ch05.html"><span class="cnum">5</span><span class="cm"><div class="cn1">Planning and Strategic Management</div><div class="cn2">規劃與策略：目標與計畫、MBO、策略管理流程、競爭優勢、Porter 策略</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">18 名詞<br>11 題<br>Q1–Q4, Q40, Q41, Q45</span></a>
+<a class="cr" href="ch06.html"><span class="cnum">6</span><span class="cm"><div class="cn1">Organizational Structure and Authority</div><div class="cn2">組織結構與權力：分工、指揮鏈、職權與權力、管理幅度、集權與分權</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">19 名詞<br>12 題<br>Q5–Q9, Q42–Q44</span></a>
+<a class="cr" href="ch07.html"><span class="cnum">7</span><span class="cm"><div class="cn1">Human Resource Management</div><div class="cn2">人力資源管理：人力規劃、工作分析、職務說明與資格、甄選工具的信度與效度</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">14 名詞<br>8 題</span></a>
+<a class="cr" href="ch08.html"><span class="cnum">8</span><span class="cm"><div class="cn1">Managing Change and Stress</div><div class="cn2">變革與壓力：變革的力量、Lewin 模型、OD、抗拒變革、壓力</div><div style="margin-top:4px"><span class="tagp g">依期中考補寫</span></div></span><span class="cs">17 名詞<br>8 題<br>Q13, Q16, Q17, Q37, Q38</span></a>
+<a class="cr" href="ch09.html"><span class="cnum">9</span><span class="cm"><div class="cn1">Groups and Teams</div><div class="cn2">團體與團隊：團體發展五階段、從眾、社會性閒散、工作團隊</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">13 名詞<br>8 題</span></a>
+<a class="cr" href="ch10.html"><span class="cnum">10</span><span class="cm"><div class="cn1">Organizational Behavior: Individuals</div><div class="cn2">個人行為：態度、OB 指標、人格、知覺與歸因、情緒智力</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">22 名詞<br>9 題</span></a>
+<a class="cr" href="ch11.html"><span class="cnum">11</span><span class="cm"><div class="cn1">Motivating Employees</div><div class="cn2">激勵：Herzberg、McClelland、工作特性模型、公平理論、期望理論</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">15 名詞<br>8 題</span></a>
+<a class="cr" href="ch12.html"><span class="cnum">12</span><span class="cm"><div class="cn1">Leadership</div><div class="cn2">領導：領導者特質、路徑–目標理論、LMX、交易型與轉換型領導</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">12 名詞<br>7 題</span></a>
+<a class="cr" href="ch13.html"><span class="cnum">13</span><span class="cm"><div class="cn1">Communication</div><div class="cn2">溝通：溝通流程、非正式溝通、資訊過載、行話、主動傾聽</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">9 名詞<br>6 題</span></a>
+<a class="cr" href="ch14.html"><span class="cnum">14</span><span class="cm"><div class="cn1">Controlling</div><div class="cn2">控制：控制流程、事前、同步、事後控制</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">7 名詞<br>6 題<br>Q19</span></a>
+</div>
 </section>
-
 </main>
-<footer class="wrap">整理自〈管理學複習講義〉（以 Robbins &amp; Coulter, Management 第 13 版課本頁面為依據）。標「補充」者不在課本頁面內，考前請以課本與老師講義為準。</footer>
-
-<script>
-/* ============ 資料 ============ */
-const TOPICS=[
- {id:1,name:'組織與人資',sub:'職權、人力規劃、信度與效度'},
- {id:2,name:'團隊',sub:'團體發展、Asch、工作團隊、社會性懈怠'},
- {id:3,name:'個人行為',sub:'OB 指標、態度、人格、知覺、歸因'},
- {id:4,name:'激勵',sub:'Herzberg、McClelland、JCM、公平、期望'},
- {id:5,name:'領導',sub:'特質、路徑目標、LMX、交易型與轉換型'},
- {id:6,name:'溝通',sub:'grapevine、資訊超載、jargon、積極傾聽'},
- {id:7,name:'控制',sub:'前饋、同步、回饋控制'}
-];
-const C=(t,front,zh,ex,key)=>({t,front,zh,ex:ex||'',key:key||''});
-const CARDS=[
-/* 1 組織與人資 */
-C(1,'responsibility','履行被指派工作的義務。','','重點是「義務」，不是權力。'),
-C(1,'line authority','讓主管有權指揮部屬工作的職權。','生產經理指揮作業員，是 line authority。','直線＝下達指令。'),
-C(1,'staff authority','為支援、協助並建議直線主管而設置的職位所擁有的職權。','人資部門替生產線提供招募建議，是 staff authority。','幕僚＝提供建議與支援，不直接指揮。'),
-C(1,'employment planning','管理者確保在對的時間、對的地方，有數量與種類都合適的人。','','關鍵字：對的人數、對的種類、對的時間。'),
-C(1,'human resource inventory','列出員工姓名、學歷、訓練、技能、語言能力等重要資料的報告。','','盤點「現有」員工。'),
-C(1,'job analysis','界定工作內容，以及執行這些工作所需行為的評估。','','是 job description 與 job specification 的資料來源（補充）。'),
-C(1,'job description','描述一份工作的書面說明。','','描述「工作」本身。'),
-C(1,'job specification','勝任這份工作所需的最低資格的書面說明。','','描述「人」要具備什麼。job description 寫工作做什麼，job specification 寫誰才做得了；兩者通常由 job analysis 的結果產生（補充）。'),
-C(1,'reliability','篩選工具能一致地測量同一件事的程度。','（補充）一把每次都量出相同長度的尺，量的卻不是你要的東西，就是有信度、沒效度。','量得穩不穩。'),
-C(1,'validity','篩選工具與某個相關效標（例如工作績效）之間經過證實的關聯。','','量得對不對、能不能預測績效。信度是效度的必要條件，但不是充分條件（補充）。'),
-/* 2 團隊 */
-C(2,'Forming','成員對團體的目的、結構與領導感到不確定，摸索可被接受的行為。（補充，定義頁不在課本照片中）','','順序：Forming → Storming → Norming → Performing → Adjourning。'),
-C(2,'Storming','成員之間出現衝突，抗拒團體對個人的控制（補充）。這個階段結束時，會出現較明確的領導層級與方向共識。','','順序：Forming → Storming → Norming → Performing → Adjourning。'),
-C(2,'Norming','成員建立親密關係，團體有強烈的認同感與同袍情誼；當團體結構穩固、成員接受同一套行為規範（norms）時，這個階段結束。','','順序：Forming → Storming → Norming → Performing → Adjourning。'),
-C(2,'Performing','團體結構已就位並被成員接受，成員的精力從彼此認識轉到完成團體任務，團體完全能運作；是長期工作團體的最後階段。','','長期團體以 Performing 為終點。'),
-C(2,'Adjourning','臨時性團體的最後階段，團體準備解散。','','只有臨時團體才會走到 Adjourning。'),
-C(2,'Asch conformity study','研究問題：想被團體接受的欲望，會不會讓人順從團體規範（conformity，從眾）？團體施加的壓力，強到足以改變成員的態度與行為嗎？書上說，答案似乎是「會」。\n實驗設計：7 到 8 人一組，比較兩張卡片：一張有一條線，另一張有三條長短不同的線，其中一條與單線相同；每位成員大聲說出哪一條相同。\n基準線：一般情況下，受試者的錯誤率不到 1%。\n關鍵操作：如果其他成員開始給錯誤答案，不知情的受試者會不會改變答案去配合他們？\n實驗結果的數字：講義沒有收錄，請對照課本。','','Asch 研究對應的是 conformity（從眾）與團體壓力；對照基準是錯誤率低於 1%。'),
-C(2,'work team (vs work group)','work teams（工作團隊）：成員針對特定的共同目標密集工作，運用正向綜效、個人與相互課責，以及互補技能。\n對照 work groups（工作團體）：目標＝分享資訊；綜效＝中性，有時為負；課責＝個人；技能＝隨機且多樣。','','用四個構面記：目標、綜效、課責、技能。團隊＝集體績效、正向綜效、個人與相互課責、互補技能。'),
-C(2,'social loafing','個人在集體工作時，比單獨工作時付出較少努力的傾向。\n團體規模：小團體（5–7 人）較擅長更快完成任務、釐清該做什麼、把事情做完；大團體的缺點之一，是每位成員的個人生產力會隨團體變大而下降。\n成因：責任分散（dispersion of responsibility）鼓勵個人偷懶；當團體成果無法歸因於任何單一個人、個人貢獻又無法衡量時，成員容易變成搭便車者（free riders）。','','兩個關鍵詞是「責任分散」與「個人貢獻無法衡量」；對策是讓每個人的貢獻可以被辨識與衡量（補充）。'),
-/* 3 個人行為 */
-C(3,'OB indicators (6 terms)','employee productivity（員工生產力）：同時衡量工作效率（efficiency）與效能（effectiveness）的績效指標。\nabsenteeism（缺勤）：沒有出勤上班。\nturnover（離職）：自願與非自願地永久離開組織。\norganizational citizenship behavior, OCB（組織公民行為）：見下一張卡。\njob satisfaction（工作滿意度）：員工對自己工作的整體態度。\nworkplace misbehavior（職場不當行為）：員工任何可能傷害組織或組織內個人的故意行為。','','productivity 兩者都要看，不只是產出量；turnover 包含被解僱，缺勤只是暫時沒來；job satisfaction 是態度，不是行為；misbehavior 關鍵字是 intentional（故意）。'),
-C(3,'organizational citizenship behavior (OCB)','不屬於正式工作要求、由員工自行決定，但有助於組織有效運作的行為。','主動協助新進同事。','關鍵字：自發、不在職責內。'),
-C(3,'attitudes（三成分）','對物件、人或事件的好惡評價，反映個人對某件事的感受。三成分：\n• cognitive component（認知成分）：個人持有的信念、意見、知識與資訊。\n• affective component（情感成分）：態度中的情緒或感覺部分。\n• behavioral component（行為成分）：對某人或某事採取特定行為的意圖。','Tenesha 堅信吸菸有害健康（認知）；「我不喜歡 Carlo，因為他抽菸」（情感）；Tenesha 選擇避開 Carlo（行為）。','行為成分是「意圖」，不是已經發生的行為；認知與情感可以導向行為結果；平常說「態度不好」，多半只指情感成分。'),
-C(3,'job involvement','員工認同自己的工作、積極參與，並認為工作表現對自我價值很重要的程度。','','對象是「工作」。'),
-C(3,'organizational commitment','員工對組織的取向，包含忠誠、認同並投入組織。','','對象是「組織」。'),
-C(3,'employee engagement','員工與工作有連結、對工作滿意，並對工作充滿熱忱。','','連結＋滿意＋熱忱。'),
-C(3,'cognitive dissonance','態度之間，或行為與態度之間，任何不相容或不一致的情形。','（補充）認為吸菸有害，自己卻仍在抽菸。','失調讓人不舒服，人通常會設法降低不一致（補充）。'),
-C(3,'MBTI','Myers-Briggs Type Indicator（邁爾斯–布里格斯類型指標）：以四個人格維度區分不同人格類型的評量工具。\n四個維度（補充）：外向 E／內向 I、感覺 S／直覺 N、思考 T／情感 F、判斷 J／感知 P。'),
-C(3,'Big Five model','檢視五項特質：extraversion（外向性）、agreeableness（親和性）、conscientiousness（盡責性）、emotional stability（情緒穩定性）、openness to experience（經驗開放性）。'),
-C(3,'locus of control','（補充）人們相信自己能控制自身命運的程度。內控者（internal）相信結果由自己決定，外控者（external）認為結果由外在力量決定。'),
-C(3,'Machiavellianism (Mach)','衡量人們務實、與人保持情感距離，並相信「目的可以合理化手段」的程度。'),
-C(3,'emotional intelligence (EI)','注意並管理情緒線索與資訊的能力。書上形容它是一組非認知（noncognitive）的技能與能力，影響個人因應環境要求與壓力的能力。五個面向：\n1. self-awareness（自我覺察）：察覺自己正在感受什麼。\n2. self-management（自我管理）：管理自己的情緒與衝動。\n3. self-motivation（自我激勵）：面對挫折與失敗仍然堅持。\n4. empathy（同理心）：感知他人的感受。\n5. social skills（社交技巧）：適應並處理他人的情緒。','','五個面向的順序要背；前三項對自己、後兩項對他人（記憶方式，補充）。了解自己情緒又擅長解讀他人情緒的人，在工作上可能更有效。'),
-C(3,'Holland’s personality–job fit','核心概念：人格與工作環境越吻合，員工越滿意、越不容易自願離職。六型取英文首字母可記成 RIASEC（補充）。\n• Realistic（實際型）：需要技能、體力與協調的身體活動\n• Investigative（研究型）：涉及思考、組織與理解的活動\n• Social（社會型）：協助與培育他人的活動\n• Conventional（傳統型）：有規則、有秩序、不模糊的活動\n• Enterprising（企業型）：能影響他人並取得權力的語言性活動\n• Artistic（藝術型）：模糊、無系統、可創意表達的活動','範例職業：技工、農夫（Realistic）；生物學家、經濟學家（Investigative）；社工、教師（Social）；會計師、銀行櫃員（Conventional）；律師、公關專員（Enterprising）；畫家、作家（Artistic）。'),
-C(3,'assumed similarity','觀察者對他人的知覺，受自己特質的影響大於受被觀察者特質的影響。','（補充）自己很重視準時，就以為別人也一樣。','三者的差別在「看什麼」：assumed similarity 看自己、stereotyping 看群體、halo effect 看單一特徵。'),
-C(3,'stereotyping','依據我們對某個群體的看法，來評斷屬於該群體的個人。','（補充）因為對方是某個群體的人，就預設他的能力。','三者的差別在「看什麼」：assumed similarity 看自己、stereotyping 看群體、halo effect 看單一特徵。'),
-C(3,'halo effect','只憑單一特徵就對一個人形成整體印象。','（補充）面試者穿著得體，就認定他能力也很強。','三者的差別在「看什麼」：assumed similarity 看自己、stereotyping 看群體、halo effect 看單一特徵。'),
-C(3,'attribution theory','觀察他人的行為時，判斷原因是 internal attribution（內在歸因，個人本身）還是 external attribution（外在歸因，環境因素）。依三個觀察來判斷：\n• distinctiveness（獨特性）：此人在其他情境也這樣表現嗎？\n• consensus（共識性）：其他人在類似情境也這樣表現嗎？\n• consistency（一致性）：此人一貫這樣表現嗎？','','低獨特性、低共識、高一致性 → 內在歸因。到「互動圖」切換看看。'),
-/* 4 激勵 */
-C(4,'motivators (Herzberg)','激勵因子：achievement 成就、recognition 認可、work itself 工作本身、responsibility 責任、advancement 升遷、growth 成長。\n來自工作內容（job content）；增加工作滿意與激勵。','','保健因子夠好，人只是不再不滿意，並不會因此被激勵；要激勵員工，得用激勵因子。滿意的相反是「沒有滿意」，不是不滿意。'),
-C(4,'hygiene factors (Herzberg)','保健因子：supervision 督導、company policy 公司政策、relationship with supervisor 與主管的關係、working conditions 工作條件、salary 薪資、relationship with peers 與同儕的關係、personal life 個人生活、relationship with employees 與部屬的關係、status 地位、security 工作保障。\n來自工作脈絡（job context）；可消除不滿意，但不會激勵人。','','薪資、工作條件、公司政策都屬保健因子，薪資不是激勵因子，是最常混淆的地方。'),
-C(4,'need for achievement (nAch)','McClelland 三種需求都是後天習得（非天生）的，是工作中的主要動機。nAch（成就需求）：相對於一套標準，追求成功與卓越的驅力。三需求中研究最多。\n• 高 nAch 的人追求個人成就，而不是成功帶來的外在獎賞；想把事情做得比以前更好、更有效率。\n• 偏好三類條件：① 能個人負責找出問題解決方法的工作；② 對績效有快速且明確的回饋；③ 適度挑戰的目標。\n• 會避開他們認為太容易或太困難的任務。\n• 高 nAch 不一定是好管理者，尤其在大型組織：高成就者專注自己的成就，而好管理者強調幫助別人達成目標。\n• nAch 可以訓練：讓員工置身於有個人責任、回饋與適度風險的情境。','','三需求都是「後天習得」；nAch 的三個偏好、以及「高 nAch 不等於好管理者」是常見題。'),
-C(4,'nPow and nAff','need for power, nPow（權力需求）：使他人以不然就不會有的方式行事的需要。\nneed for affiliation, nAff（親和需求）：渴望友善、親近的人際關係。\n講義只列出這兩項的名稱與定義。','','三種需求（nAch、nPow、nAff）都是後天習得。'),
-C(4,'Job Characteristics Model (JCM)','三層結構：核心工作面向 → 關鍵心理狀態 → 個人與工作結果。\n• skill variety、task identity、task significance → experienced meaningfulness of the work（體驗到工作的意義）\n• autonomy → experienced responsibility for outcomes of the work（體驗到對工作成果的責任）\n• feedback → knowledge of the actual results of the work activities（了解工作的實際成果）\n結果：high internal work motivation、high-quality work performance、high satisfaction with the work、low absenteeism and turnover。\n調節變數：employee growth-need strength（員工成長需求強度），指個人對自尊與自我實現的渴望；成長需求越強的人，工作具備核心面向時，越容易產生這些心理狀態並正向回應。','','五個核心面向分屬三種心理狀態：前三項→意義、autonomy→責任、feedback→知道成果。'),
-C(4,'combine tasks','工作再設計指引之一。combine tasks（合併任務）：把原本切得零碎的任務合併成較大、較完整的工作單元，主要用來提升 skill variety 與 task identity。（這個對應是從課本圖判讀，待對照課本確認）','','這一項是「行動」，對應的是 JCM 的「核心工作面向」。'),
-C(4,'equity theory','員工會把自己工作的投入對產出比（input-to-outcome ratio），與相關他人的比率相比，再矯正任何不公平。\nreferent（比較對象）：個人拿來比較以評估公平的人、制度或自己（persons、systems、selves）。','','比的是「比率」，不是絕對薪資。'),
-C(4,'distributive justice','對報酬的數量與在個人之間的分配是否公平的知覺。','（補充）同組兩人付出差不多，卻拿到不同分數，是分配公平的問題。','看結果：分到多少。'),
-C(4,'procedural justice','對決定報酬分配所用程序是否公平的知覺。','（補充）不清楚成績是怎麼評的，就是程序公平的問題。','看過程：怎麼決定的。'),
-C(4,'expectancy theory','Victor Vroom 提出：個人傾向以某種方式行動，取決於對「這個行動會帶來某個結果」的期望，以及「這個結果對自己的吸引力」。\n模型：individual effort → A → individual performance → B → organizational rewards → C → individual goals。\n• A＝effort–performance linkage（expectancy，期望）：我要多努力，才能達到某個績效水準？\n• B＝performance–reward linkage（instrumentality，工具性）：達到績效後，我能得到什麼報酬？\n• C＝attractiveness（valence，效價）：我有多想要那份報酬？','','A＝expectancy、B＝instrumentality、C＝valence，三個名詞要和字母對應起來；任一環節很弱，動機就會降低（補充）。'),
-/* 5 領導 */
-C(5,'leader traits (8)','Exhibit 12-1 的八項特質：\n1. Drive（驅力）：努力程度高，成就欲強、有抱負、精力充沛、不屈不撓，而且主動。\n2. Desire to lead（領導欲望）：強烈渴望影響並領導他人，願意承擔責任。\n3. Honesty and integrity（誠實與正直）：誠實、不欺騙，言行一致，與追隨者建立信任關係。\n4. Self-confidence（自信）：展現自信，說服追隨者相信目標與決策是對的。\n5. Intelligence（智力）：足以蒐集、整合並詮釋大量資訊，並能創造願景、解決問題、做出正確決策。\n6. Job-relevant knowledge（與工作相關的知識）：對公司、產業與技術事務有高度了解。\n7. Extraversion（外向性）：精力充沛、活潑，善社交、果斷，很少沉默或退縮。\n8. Proneness to guilt（內疚傾向）：與領導效能正相關，因為它會產生對他人的強烈責任感。','','八項要能列出來；其中 Extraversion 與 Big Five 重名，注意不要與人格那一節混淆。'),
-C(5,'path-goal theory','領導者的工作，是協助追隨者達成自己的目標，並提供必要的指引或支持，確保他們的目標與組織或團體的目標相容。\n由 Robert House 提出，源自期望理論。名稱的意思：有效的領導者幫追隨者釐清通往工作目標的路徑，並減少途中的障礙與陷阱。\n與 Fiedler 的差別：Fiedler 認為領導者無法改變自己的行為；House 假設領導者彈性，可依情境展現任何或全部四種風格。','','路徑目標理論之後還有兩類情境變數調節領導行為與結果的關係，講義沒有收錄，請對照課本。'),
-C(5,'four leader behaviors (path-goal)','• directive leader（指導型）：讓部屬知道自己被期望做什麼，安排工作時程，並明確指引該怎麼完成任務。\n• supportive leader（支持型）：關心追隨者的需求，設身處地為他們著想，態度友善。\n• participative leader（參與型）：決策前先與團體成員討論，並採用他們的建議。\n• achievement-oriented leader（成就導向型）：設定具挑戰性的目標，期望追隨者發揮最高水準。','U2 主唱 Bono 用支持型與參與型的方式：表達對樂團成員才華的感謝，並讓他們參與決策。','四種行為的名稱要能對上一句話。'),
-C(5,'leader-member exchange (LMX)','領導者會建立 in-group 與 out-group；在 in-group 中的成員，績效評價較高、離職較少、工作滿意度較高。','','LMX 的重點是「同一位領導者對部屬不同待遇」。'),
-C(5,'transactional leaders','主要透過社會交換（交易）來領導：以社會交換引導或激勵追隨者朝既定目標前進，用獎勵換取生產力。','','交易型＝以獎勵換績效。'),
-C(5,'transformational leaders','激勵並啟發（轉化）追隨者，達成非凡的成果。用三種方式：\n① 關注每位追隨者個人的關切與發展需求；\n② 幫助追隨者用新方式看舊問題，改變他們對議題的覺察；\n③ 能激發、喚起並鼓舞追隨者為達成團體目標付出額外努力。\n兩者不該被看成對立：轉換型是建立在交易型之上，產生的員工努力與績效超過單靠交易型才有的水準。轉換型領導者還會讓追隨者具備質疑的能力，連領導者自己的觀點也可以質疑。\n證據：書中說支持轉換型優於交易型的證據很充分，轉換型管理者被評為更有效、績效更高、更有升遷潛力、人際更敏感。該段最後一句講義沒有收錄，請對照課本。','','轉換型＝激勵人超越常規的表現，而且建立在交易型之上、不是取代它。'),
-C(5,'empowerment','增加工作者決策裁量權的作為。','','重點是「決策裁量」變大，和工作特性模型中的 autonomy 相呼應（補充）。'),
-C(5,'credibility','追隨者認為某人誠實、有能力，而且能啟發他人的程度。','','三個關鍵字是 honest、competent、able to inspire；它是「追隨者的知覺」，不是領導者自己說了算。'),
-/* 6 溝通 */
-C(6,'grapevine','非正式（unofficial）的溝通管道。','（補充）裁員消息先在茶水間傳開。','對照正式管道。'),
-C(6,'information overload','資訊量超過處理能力時產生的結果。','','重點是「量」超過「處理能力」；屬溝通障礙（補充）。'),
-C(6,'jargon','某個學科或產業專用的技術性語言。','','同行之間有效率，對外人會變成障礙（補充）。'),
-C(6,'active listening','為了理解完整意思而聆聽，不過早做出判斷或解讀。','','關鍵字：full meaning、premature judgments（過早判斷）。'),
-/* 7 控制 */
-C(7,'feedforward control','活動開始「之前」，作用在 input。預先預測問題（anticipates problems），在實際活動前就預防問題，是最理想的控制類型。','麥當勞進入莫斯科時，派內部品管專家協助當地農民種出高品質馬鈴薯、協助烘焙師烘出高品質麵包，讓莫斯科的薯條和奧馬哈的一樣好吃。航空公司定期的預防性維修計畫，也是 feedforward control。','前饋控制是書上特別標示的「最理想」類型，因為它是預防而不是補救。'),
-C(7,'concurrent control','活動「進行中」，作用在 processes。問題發生的同時就矯正（corrects problems as they happen）。','','前、中、後：中＝processes。'),
-C(7,'feedback control','活動「完成後」，作用在 output。問題發生之後才矯正（corrects problems after they occur）。','','前、中、後：後＝output。')
-];
-CARDS.forEach((c,i)=>c.id=i);
-
-const QUIZ=[
-{t:1,q:'Which term describes the right of a manager to direct the work of subordinates?',o:['Staff authority','Line authority','Responsibility','Job specification'],a:1,
- e:'直線職權（line authority）讓主管有權指揮部屬工作。staff authority 是提供建議與支援、不直接指揮；responsibility 是履行被指派工作的「義務」。'},
-{t:1,q:'A written statement of the minimum qualifications a person needs to perform a job is called a:',o:['Job description','Job analysis','Human resource inventory','Job specification'],a:3,
- e:'job specification 描述「人」要具備什麼；job description 描述「工作」本身；job analysis 是兩者的資料來源（補充）。'},
-{t:1,q:'A selection test gives almost the same score every time it is used, but the score does not predict job performance. The test is:',o:['Valid but not reliable','Neither reliable nor valid','Reliable but not valid','Both reliable and valid'],a:2,
- e:'reliability（信度）＝量得穩；validity（效度）＝與工作績效等效標的關聯。每次分數都一樣是有信度，但不能預測績效就是沒效度。比喻（補充）：每次都量出相同長度的尺，量的卻不是你要的東西。'},
-{t:2,q:'Which stage is the last stage of a long-term work group in the five stages of group development?',o:['Performing','Norming','Storming','Adjourning'],a:0,
- e:'順序是 Forming → Storming → Norming → Performing → Adjourning。長期工作團體以 Performing 為終點，只有臨時團體才會走到 Adjourning。'},
-{t:2,q:'Compared with a work group, a work team is characterized by:',o:['Neutral synergy and individual accountability','Positive synergy and both individual and mutual accountability','Random and varied skills','Sharing information as its main goal'],a:1,
- e:'工作團隊：目標＝集體績效、綜效＝正向、課責＝個人與相互、技能＝互補。其他三項都是 work group 的特徵（分享資訊、綜效中性、隨機且多樣的技能）。'},
-{t:2,q:'Which situation is most likely to produce social loafing?',o:['Each member’s contribution is measured and reported','A small group of five to seven members','Members whose skills complement one another','A group result that cannot be traced to any one person, with individual effort hard to measure'],a:3,
- e:'責任分散會鼓勵個人偷懶：當團體成果無法歸因於任何單一個人、個人貢獻又無法衡量時，成員容易變成搭便車者（free riders）。'},
-{t:3,q:'Which is the best example of organizational citizenship behavior (OCB)?',o:['Volunteering to help a new coworker learn the job','Finishing a report assigned by the manager','Taking an approved day off','Attending a mandatory safety training'],a:0,
- e:'OCB 是不屬於正式工作要求、由員工自行決定，但有助於組織有效運作的行為。關鍵字：自發、不在職責內。例：主動協助新進同事。'},
-{t:3,q:'Tenesha firmly believes that smoking is harmful to health. Which component of an attitude does this show?',o:['Affective component','Behavioral component','Cognitive component','Emotional-stability component'],a:2,
- e:'認知成分（cognitive）＝信念、意見、知識與資訊，例如 Tenesha 堅信吸菸有害健康。情感成分是「我不喜歡 Carlo，因為他抽菸」；行為成分是避開 Carlo 的意圖。'},
-{t:3,q:'Which pattern of observations leads people to make an INTERNAL attribution?',o:['High distinctiveness, high consensus, low consistency','Low distinctiveness, low consensus, high consistency','High distinctiveness, low consensus, low consistency','Low distinctiveness, high consensus, low consistency'],a:1,
- e:'低獨特性、低共識、高一致性 → 內在歸因。高獨特性、高共識、低一致性則各自指向外在歸因。'},
-{t:3,q:'Which of the following is NOT one of the five dimensions of emotional intelligence (EI)?',o:['Empathy','Self-motivation','Social skills','Locus of control'],a:3,
- e:'EI 五個面向是 self-awareness、self-management、self-motivation、empathy、social skills。locus of control（控制觀）屬於人格特質。'},
-{t:3,q:'A manager assumes that his team values punctuality simply because he does. This is an example of:',o:['Assumed similarity','Halo effect','Stereotyping','Cognitive dissonance'],a:0,
- e:'assumed similarity：對他人的知覺受自己特質的影響較大，重點是「看自己」。stereotyping 看群體；halo effect 看單一特徵。'},
-{t:4,q:'According to Herzberg, which of the following is a hygiene factor?',o:['Achievement','Recognition','Salary','Growth'],a:2,
- e:'薪資屬於保健因子（hygiene factor），來自工作脈絡，可消除不滿意但不會激勵人。achievement、recognition、growth 都是激勵因子。薪資不是激勵因子，是最常混淆的地方。'},
-{t:4,q:'Which of the following does a person with a high need for achievement (nAch) prefer?',o:['Very easy tasks that guarantee success','Work with personal responsibility, quick clear feedback, and moderately challenging goals','Tasks whose results depend on luck rather than on the individual','Extremely difficult goals that are unlikely to be reached'],a:1,
- e:'高 nAch 的人偏好：個人負責的工作、快速且明確的回饋、適度挑戰的目標，並會避開太容易或太困難的任務。'},
-{t:4,q:'In the Job Characteristics Model, which core job dimension leads to the psychological state “experienced responsibility for outcomes of the work”?',o:['Skill variety','Task significance','Feedback','Autonomy'],a:3,
- e:'skill variety、task identity、task significance → 意義；autonomy → 責任；feedback → 知道成果。'},
-{t:4,q:'In equity theory, employees compare their own input-to-outcome ratio with that of:',o:['A referent: a person, a system, or themselves','The company’s average salary','The immediate supervisor','The written job description'],a:0,
- e:'公平理論比的是「比率」，不是絕對薪資；比較對象 referent 有三種：persons、systems、selves。'},
-{t:4,q:'In expectancy theory, the link between performance and organizational rewards is called:',o:['Expectancy','Valence','Instrumentality','Equity'],a:2,
- e:'A＝effort–performance（expectancy）；B＝performance–reward（instrumentality）；C＝attractiveness（valence）。'},
-{t:5,q:'A leader who sets challenging goals and expects followers to perform at the highest level is using which path-goal behavior?',o:['Directive','Achievement-oriented','Supportive','Participative'],a:1,
- e:'成就導向型（achievement-oriented）設定具挑戰性的目標，期望追隨者發揮最高水準。directive 是明確指引與安排時程；supportive 是關心需求；participative 是決策前先討論。'},
-{t:5,q:'According to leader-member exchange (LMX) theory, members of the in-group tend to have:',o:['Higher performance ratings, lower turnover, and higher job satisfaction','Lower performance ratings and higher turnover','Exactly the same treatment as members of the out-group','Lower job satisfaction but higher pay'],a:0,
- e:'LMX 的重點是同一位領導者對部屬不同待遇：in-group 成員績效評價較高、離職較少、工作滿意度較高。'},
-{t:5,q:'Which statement about transactional and transformational leadership is correct?',o:['They are opposite styles, so a leader must choose one','Transactional leaders mainly inspire followers to go beyond ordinary performance','Transformational leaders mainly exchange rewards for productivity','Transformational leadership builds on transactional leadership'],a:3,
- e:'兩者不該被看成對立：轉換型是建立在交易型之上，產生的員工努力與績效超過單靠交易型才有的水準。以獎勵換績效的是交易型。'},
-{t:5,q:'Which of the following is NOT one of the eight leader traits listed in Exhibit 12-1?',o:['Drive','Honesty and integrity','Agreeableness','Job-relevant knowledge'],a:2,
- e:'八項特質是 Drive、Desire to lead、Honesty and integrity、Self-confidence、Intelligence、Job-relevant knowledge、Extraversion、Proneness to guilt。agreeableness 是 Big Five 的特質，不在這八項裡。'},
-{t:6,q:'Information overload occurs when:',o:['A message is full of technical language from one field','The amount of information exceeds a person’s capacity to process it','Messages travel through unofficial channels','A listener makes judgments before the speaker finishes'],a:1,
- e:'information overload 是資訊量超過處理能力時產生的結果。技術性語言是 jargon；非正式管道是 grapevine；過早判斷是積極傾聽要避免的事。'},
-{t:6,q:'Active listening means listening for the full meaning of a message without:',o:['Making premature judgments or interpretations','Asking what the speaker means','Paying attention to the speaker','Trying to understand the whole message'],a:0,
- e:'積極傾聽（active listening）是為了理解完整意思而聆聽，不過早做出判斷或解讀。關鍵字：full meaning、premature judgments。'},
-{t:7,q:'Before opening in Moscow, McDonald’s sent quality-control specialists to help local farmers grow high-quality potatoes. This is an example of:',o:['Feedback control','Concurrent control','Output control','Feedforward control'],a:3,
- e:'在活動開始之前就預防問題，是 feedforward control（前饋控制）。航空公司定期的預防性維修計畫也是同一類。'},
-{t:7,q:'Which type of control corrects problems as they happen, while the activity is in progress?',o:['Feedforward control','Feedback control','Concurrent control','Input control'],a:2,
- e:'concurrent control（同步控制）發生在活動進行中、作用在 processes，問題發生的同時就矯正。'},
-{t:7,q:'Which type of control works on output and corrects problems after they occur?',o:['Feedforward control','Feedback control','Concurrent control','Input control'],a:1,
- e:'feedback control（回饋控制）發生在活動完成後、作用在 output，問題發生之後才矯正。'}
-];
-
-const $=id=>document.getElementById(id);
-const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-
-/* ============ 狀態 ============ */
-let marks=store.get('mgmt-marks')||{};
-let answers=Array(QUIZ.length).fill(null);
-let filter=0;       // 0=全部, 1-7=主題, 'unk'=只看不熟
-let deck=[], idx=0, flipped=false;
-
-function wrongByTopic(){
-  const w={};
-  QUIZ.forEach((q,i)=>{ if(answers[i]!==null && answers[i]!==q.a) w[q.t]=(w[q.t]||0)+1; });
-  return w;
-}
-
-/* ============ 首頁主題 ============ */
-function renderTopics(){
-  const w=wrongByTopic();
-  const answered=answers.some(a=>a!==null);
-  $('tlist').innerHTML=TOPICS.map(t=>{
-    const n=CARDS.filter(c=>c.t===t.id).length;
-    const unk=CARDS.filter(c=>c.t===t.id && marks[c.id]==='unk').length;
-    const qn=QUIZ.filter(q=>q.t===t.id).length;
-    const wr=w[t.id]||0;
-    const quizTxt=answered?(wr?`測驗答錯 <b>${wr}</b>/${qn}`:`<span class="ok">測驗全對</span>`):`<span class="ok">測驗 ${qn} 題</span>`;
-    return `<button class="trow" type="button" data-t="${t.id}"><span class="tnum">${t.id}</span><span class="tmain"><span class="tname">${t.name}</span><br><span class="tsub">${t.sub}</span></span><span class="tstat">${n} 張卡<br>${unk?`不熟 <b>${unk}</b>`:'<span class="ok">不熟 0</span>'}<br>${quizTxt}</span></button>`;
-  }).join('');
-}
-$('tlist').addEventListener('click',e=>{
-  const b=e.target.closest('.trow'); if(!b) return;
-  setFilter(Number(b.dataset.t));
-  $('cards').scrollIntoView({behavior:'smooth',block:'start'});
-});
-
-/* ============ 名詞卡 ============ */
-function renderFilters(){
-  const defs=[[0,'全部 '+CARDS.length]].concat(TOPICS.map(t=>[t.id,t.id+' '+t.name])).concat([['unk','只看不熟 '+Object.values(marks).filter(v=>v==='unk').length]]);
-  $('filters').innerHTML=defs.map(([k,l])=>`<button class="chip-f" type="button" data-f="${k}" aria-pressed="${String(k)===String(filter)}">${l}</button>`).join('');
-}
-$('filters').addEventListener('click',e=>{
-  const b=e.target.closest('.chip-f'); if(!b) return;
-  const f=b.dataset.f; setFilter(f==='unk'?'unk':Number(f));
-});
-function setFilter(f){
-  filter=f;
-  deck=CARDS.filter(c=> f===0 ? true : f==='unk' ? marks[c.id]==='unk' : c.t===f);
-  idx=0; flipped=false;
-  renderFilters(); renderCard();
-}
-function para(txt){return txt.split('\n').map(s=>`<p>${esc(s)}</p>`).join('')}
-function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
-function renderCard(){
-  const fc=$('fc');
-  const empty=deck.length===0;
-  ['b-unk','b-knw','b-prev','b-next'].forEach(id=>$(id).disabled=empty);
-  if(empty){
-    fc.innerHTML='<div class="tag">沒有卡片</div><div class="term">目前沒有標成「不熟」的卡片</div><div class="tap">先到其他主題翻卡，把不熟的標起來。</div>';
-    fc.setAttribute('aria-label','沒有卡片'); $('pos').textContent=''; return;
-  }
-  const c=deck[idx];
-  const tn=TOPICS.find(t=>t.id===c.t).name;
-  if(!flipped){
-    fc.innerHTML=`<div class="tag">${c.t} ${tn}</div><div class="term">${esc(c.front)}</div><div class="tap">點一下翻面</div>`;
-    fc.setAttribute('aria-label','名詞卡正面：'+c.front+'。點一下翻面');
-  }else{
-    fc.innerHTML=`<div class="tag">${c.t} ${tn}</div><div class="back-term">${esc(c.front)}</div>`+
-      `<div class="sec"><div class="lab">中文說明</div>${para(c.zh||'')}</div>`+
-      (c.ex?`<div class="sec"><div class="lab">例子</div>${para(c.ex)}</div>`:'')+
-      (c.key?`<div class="sec"><div class="lab">考點</div>${para(c.key)}</div>`:'');
-    fc.setAttribute('aria-label','名詞卡背面：'+c.front+'。點一下翻回正面');
-  }
-  const m=marks[c.id];
-  $('b-unk').classList.toggle('on',m==='unk'); $('b-knw').classList.toggle('on',m==='knw');
-  $('pos').textContent=`${idx+1} / ${deck.length}`;
-}
-$('fc').addEventListener('click',()=>{if(deck.length){flipped=!flipped;renderCard()}});
-$('fc').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&deck.length){e.preventDefault();flipped=!flipped;renderCard()}});
-function go(d){ if(!deck.length) return; idx=(idx+d+deck.length)%deck.length; flipped=false; renderCard(); }
-$('b-prev').addEventListener('click',()=>go(-1));
-$('b-next').addEventListener('click',()=>go(1));
-function mark(v){
-  if(!deck.length) return;
-  const c=deck[idx]; marks[c.id]=v; store.set('mgmt-marks',marks);
-  renderTopics(); renderFilters();
-  if(filter==='unk' && v==='knw'){ /* 從「只看不熟」移出 */
-    deck=deck.filter(x=>x.id!==c.id); if(idx>=deck.length) idx=0; flipped=false; renderCard(); return;
-  }
-  if(deck.length>1) go(1); else renderCard();
-}
-$('b-unk').addEventListener('click',()=>mark('unk'));
-$('b-knw').addEventListener('click',()=>mark('knw'));
-$('b-reset').addEventListener('click',()=>{marks={};store.set('mgmt-marks',marks);renderTopics();setFilter(filter===('unk')?0:filter)});
-
-/* ============ 互動圖：分頁 ============ */
-const TABS=['hz','at','ex','ct'];
-TABS.forEach(k=>$('t-'+k).addEventListener('click',()=>{
-  TABS.forEach(j=>{const on=j===k;$('t-'+j).setAttribute('aria-selected',on);$('p-'+j).hidden=!on});
-}));
-
-/* ---- Herzberg ---- */
-const HZ=[
- ['achievement','成就','mot'],['recognition','認可','mot'],['work itself','工作本身','mot'],['responsibility','責任','mot'],['advancement','升遷','mot'],['growth','成長','mot'],
- ['supervision','督導','hyg'],['company policy','公司政策','hyg'],['relationship with supervisor','與主管的關係','hyg'],['working conditions','工作條件','hyg'],['salary','薪資','hyg'],
- ['relationship with peers','與同儕的關係','hyg'],['personal life','個人生活','hyg'],['relationship with employees','與部屬的關係','hyg'],['status','地位','hyg'],['security','工作保障','hyg']
-].map((r,i)=>({id:i,en:r[0],zh:r[1],type:r[2]}));
-const HZN={mot:'激勵因子（motivators）',hyg:'保健因子（hygiene factors）'};
-let hzPlaced={}, hzSel=null, hzWrong=0;
-function hzOrder(){ // 固定但打散的順序
-  const o=[...HZ.keys()]; const seq=[10,2,7,13,0,5,9,15,3,11,6,1,14,8,12,4]; return seq;
-}
-function hzChip(it){
-  const b=document.createElement('button'); b.type='button'; b.className='chip'; b.dataset.id=it.id; b.setAttribute('aria-pressed','false');
-  b.textContent=`${it.en} ${it.zh}`; return b;
-}
-function hzRender(){
-  const pool=$('hz-pool'); pool.innerHTML='';
-  hzOrder().forEach(i=>{ if(hzPlaced[i]===undefined){ const c=hzChip(HZ[i]); if(hzSel===i) c.setAttribute('aria-pressed','true'); pool.appendChild(c);} });
-  ['mot','hyg'].forEach(t=>{
-    const zl=$('zl-'+t); zl.innerHTML='';
-    HZ.filter(it=>hzPlaced[it.id]===t).forEach(it=>{const s=document.createElement('span');s.className='placed';s.textContent=`✓ ${it.en} ${it.zh}`;zl.appendChild(s)});
-  });
-  const n=Object.keys(hzPlaced).length;
-  $('hz-stat').textContent=`已放對 ${n} / ${HZ.length}　放錯 ${hzWrong} 次`;
-  if(n===HZ.length){
-    $('hz-msg').className='msg good';
-    $('hz-msg').textContent='全部放對了。重點：保健因子夠好，人只是不再不滿意，並不會因此被激勵；要激勵員工，得用激勵因子。薪資是保健因子，不是激勵因子。';
-  }
-}
-function hzPlace(id,type){
-  const it=HZ[id]; if(!it||hzPlaced[id]!==undefined) return;
-  const msg=$('hz-msg');
-  if(it.type===type){
-    hzPlaced[id]=type; hzSel=null;
-    msg.className='msg good';
-    msg.textContent=`✓ ${it.en} 是${HZN[type]}，來自${type==='mot'?'工作內容（job content）':'工作脈絡（job context）'}。`;
-    hzRender();
-  }else{
-    hzWrong++; hzSel=null;
-    msg.className='msg bad';
-    msg.textContent=`✗ ${it.en} 不是${HZN[type]}。它屬於${HZN[it.type]}。`;
-    hzRender();
-    const ch=$('hz-pool').querySelector(`[data-id="${id}"]`); if(ch){ch.classList.add('shake');}
-  }
-}
-$('hz-pool').addEventListener('click',e=>{
-  if(hzJustDragged) return;
-  const c=e.target.closest('.chip'); if(!c) return;
-  const id=Number(c.dataset.id); hzSel=(hzSel===id)?null:id; hzRender();
-  if(hzSel!==null){ $('hz-msg').className='msg'; $('hz-msg').textContent=`已選「${HZ[id].en}」。再點一下要放的區塊。`; }
-});
-['mot','hyg'].forEach(t=>{
-  const z=$('z-'+t);
-  z.addEventListener('click',()=>{ if(hzSel!==null) hzPlace(hzSel,t); });
-  z.addEventListener('keydown',e=>{ if((e.key==='Enter'||e.key===' ')&&hzSel!==null){e.preventDefault();hzPlace(hzSel,t);} });
-});
-let hzJustDragged=false, hzDrag=null;
-$('hz-pool').addEventListener('pointerdown',e=>{
-  const c=e.target.closest('.chip'); if(!c) return;
-  hzDrag={chip:c,id:Number(c.dataset.id),x0:e.clientX,y0:e.clientY,moved:false,ghost:null,pid:e.pointerId};
-  try{c.setPointerCapture(e.pointerId)}catch(_){}
-});
-function zoneAt(x,y){const el=document.elementFromPoint(x,y);return el?el.closest('.zone'):null}
-window.addEventListener('pointermove',e=>{
-  const d=hzDrag; if(!d||e.pointerId!==d.pid) return;
-  if(!d.moved && Math.hypot(e.clientX-d.x0,e.clientY-d.y0)>8){
-    d.moved=true; d.chip.classList.add('lifting');
-    const g=d.chip.cloneNode(true); g.classList.remove('lifting'); g.classList.add('ghost'); document.body.appendChild(g); d.ghost=g;
-  }
-  if(d.moved){
-    d.ghost.style.transform=`translate(${e.clientX-20}px,${e.clientY-20}px)`;
-    document.querySelectorAll('.zone').forEach(z=>z.classList.remove('over'));
-    const z=zoneAt(e.clientX,e.clientY); if(z) z.classList.add('over');
-  }
-});
-function endDrag(e,cancel){
-  const d=hzDrag; if(!d||e.pointerId!==d.pid) return;
-  hzDrag=null;
-  document.querySelectorAll('.zone').forEach(z=>z.classList.remove('over'));
-  if(d.moved){
-    d.ghost.remove(); d.chip.classList.remove('lifting');
-    hzJustDragged=true; setTimeout(()=>{hzJustDragged=false},50);
-    if(!cancel){ const z=zoneAt(e.clientX,e.clientY); if(z) hzPlace(d.id,z.dataset.type); }
-  }
-}
-window.addEventListener('pointerup',e=>endDrag(e,false));
-window.addEventListener('pointercancel',e=>endDrag(e,true));
-$('hz-reset').addEventListener('click',()=>{hzPlaced={};hzSel=null;hzWrong=0;$('hz-msg').className='msg';$('hz-msg').textContent='';hzRender()});
-$('hz-show').addEventListener('click',()=>{HZ.forEach(it=>hzPlaced[it.id]=it.type);hzSel=null;hzRender()});
-hzRender();
-
-/* ---- 歸因理論 ---- */
-const AT=[
- {q:'此人在其他情境也這樣表現嗎？',en:'distinctiveness（獨特性）',yes:['低獨特性','int'],no:['高獨特性','ext']},
- {q:'其他人在類似情境也這樣表現嗎？',en:'consensus（共識性）',yes:['高共識','ext'],no:['低共識','int']},
- {q:'此人一貫這樣表現嗎？',en:'consistency（一致性）',yes:['高一致性','int'],no:['低一致性','ext']}
-];
-let atS=['yes','no','yes'];
-function atRender(){
-  $('at-rows').innerHTML=AT.map((r,i)=>{
-    const pick=r[atS[i]];
-    return `<div class="qrow"><div class="qt">${r.q}</div><div class="qe">${r.en}</div>
-      <div class="seg"><button type="button" data-i="${i}" data-v="yes" aria-pressed="${atS[i]==='yes'}">是</button><button type="button" data-i="${i}" data-v="no" aria-pressed="${atS[i]==='no'}">否</button></div>
-      <div class="reads">→ ${pick[0]} → ${pick[1]==='int'?'指向內在歸因':'指向外在歸因'}</div></div>`;
-  }).join('');
-  const ints=AT.filter((r,i)=>r[atS[i]][1]==='int').length, exts=3-ints;
-  let big,sub;
-  if(ints===3){big='內在歸因（internal attribution）';sub='三個線索都指向：原因在此人本身，例如他的能力或努力。'}
-  else if(exts===3){big='外在歸因（external attribution）';sub='三個線索都指向：原因在環境因素，例如情境或運氣。'}
-  else{big=`線索不一致：${ints} 項指向內在、${exts} 項指向外在`;sub='講義只給每個條件單獨指向的方向，以及三項一致時的結論；線索混在一起時，講義沒有定論。'}
-  $('at-verdict').innerHTML=`<div class="big">${big}</div><div>${sub}</div>`;
-}
-$('at-rows').addEventListener('click',e=>{
-  const b=e.target.closest('button'); if(!b) return;
-  atS[Number(b.dataset.i)]=b.dataset.v; atRender();
-});
-$('at-int').addEventListener('click',()=>{atS=['yes','no','yes'];atRender()});
-$('at-ext').addEventListener('click',()=>{atS=['no','yes','no'];atRender()});
-atRender();
-
-/* ---- 期望理論 ---- */
-const EXR={A:$('ex-a'),B:$('ex-b'),C:$('ex-c')};
-function exRender(){
-  const a=+EXR.A.value,b=+EXR.B.value,c=+EXR.C.value;
-  $('ex-av').textContent=a+'%';$('ex-bv').textContent=b+'%';$('ex-cv').textContent=c+'%';
-  const m=Math.round(a*b*c/10000);
-  $('ex-big').textContent=`動機示意：${m}%`;
-  $('ex-meter').style.width=m+'%';
-  $('ex-meter-lbl').setAttribute('aria-label','動機示意條 '+m+'%');
-  const vals={A:a,B:b,C:c}, mn=Math.min(a,b,c);
-  const weak=Object.keys(vals).filter(k=>vals[k]===mn);
-  const Q={A:'A：我要多努力，才能達到某個績效水準？',B:'B：達到績效後，我能得到什麼報酬？',C:'C：我有多想要那份報酬？'};
-  $('ex-weak').textContent= weak.length===3 ? '三個環節一樣強。' : `最弱的環節：${weak.join('、')}（${weak.map(k=>Q[k]).join(' ')}）`;
-}
-Object.values(EXR).forEach(s=>s.addEventListener('input',exRender));
-document.querySelectorAll('#p-ex .presets button').forEach(b=>b.addEventListener('click',()=>{
-  const [a,bb,c]=b.dataset.p.split(',');EXR.A.value=a;EXR.B.value=bb;EXR.C.value=c;exRender();
-}));
-exRender();
-
-/* ---- 控制 ---- */
-const CT=[
- {n:'feedforward control（前饋控制）',when:'活動開始「之前」',where:'input（投入）',key:'預先預測問題（anticipates problems），在實際活動前就預防問題，是最理想的控制類型。',
-  ex:'麥當勞進入莫斯科時，派內部品管專家協助當地農民種出高品質馬鈴薯、協助烘焙師烘出高品質麵包，讓莫斯科的薯條和奧馬哈的一樣好吃。航空公司定期的預防性維修計畫，目的是發現並盡量預防可能導致事故的結構損傷，也是 feedforward control。'},
- {n:'concurrent control（同步控制）',when:'活動「進行中」',where:'processes（過程）',key:'問題發生的同時就矯正（corrects problems as they happen）。',ex:''},
- {n:'feedback control（回饋控制）',when:'活動「完成後」',where:'output（產出）',key:'問題發生之後才矯正（corrects problems after they occur）。',ex:''}
-];
-function ctRender(k){
-  document.querySelectorAll('#ct-btns button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===String(k))));
-  [0,1,2].forEach(i=>$('ct-f'+i).classList.toggle('on',i===k));
-  const c=CT[k];
-  $('ct-detail').innerHTML=`<div class="dt">${c.n}</div><dl><dt>時間點</dt><dd>${c.when}，作用在 ${c.where}</dd><dt>重點</dt><dd>${c.key}</dd>${c.ex?`<dt>例子</dt><dd>${c.ex}</dd>`:''}<dt>考點</dt><dd>用「前、中、後」記時間點，再對上 input、processes、output；前饋控制是書上特別標示的「最理想」類型，因為它是預防而不是補救。</dd></dl>`;
-}
-document.querySelectorAll('#ct-btns button').forEach(b=>b.addEventListener('click',()=>ctRender(Number(b.dataset.k))));
-ctRender(0);
-
-/* ============ 測驗 ============ */
-let qOrder=[...QUIZ.keys()], qPos=0, qLocked=false, qView='quiz';
-const L=['A','B','C','D'];
-function renderQuiz(){
-  const box=$('qbox');
-  if(qView==='result') return renderResult();
-  const i=qOrder[qPos], q=QUIZ[i];
-  const done=answers.filter(a=>a!==null).length;
-  const tn=TOPICS.find(t=>t.id===q.t).name;
-  box.innerHTML=`<div class="qprog"><span>第 ${qPos+1} / ${qOrder.length} 題</span><span>已答 ${done} / ${QUIZ.length}</span></div>
-  <div class="qbar"><div style="width:${(qPos/qOrder.length)*100}%"></div></div>
-  <div class="qtopic">${q.t} ${tn}</div>
-  <div class="qtext">${esc(q.q)}</div>
-  <div class="opts" id="opts">${q.o.map((t,k)=>`<button class="opt" type="button" data-k="${k}"><span class="l">${L[k]}</span><span>${esc(t)}</span></button>`).join('')}</div>
-  <div id="expl"></div><div class="ctl" id="qnext"></div>`;
-  qLocked=false;
-}
-$('qbox').addEventListener('click',e=>{
-  const o=e.target.closest('.opt');
-  if(o && !qLocked){ pick(Number(o.dataset.k)); return; }
-  if(e.target.id==='q-next'){ qPos++; if(qPos>=qOrder.length){qView='result'} renderQuiz(); renderTopics(); scrollQ(); }
-  if(e.target.id==='q-again'){ answers=Array(QUIZ.length).fill(null); qOrder=[...QUIZ.keys()]; qPos=0; qView='quiz'; renderQuiz(); renderTopics(); scrollQ(); }
-  if(e.target.id==='q-retry'){ const wrong=QUIZ.map((q,i)=>i).filter(i=>answers[i]!==QUIZ[i].a); wrong.forEach(i=>answers[i]=null); qOrder=wrong; qPos=0; qView='quiz'; renderQuiz(); renderTopics(); scrollQ(); }
-  const rv=e.target.closest('[data-review]');
-  if(rv){ setFilter(Number(rv.dataset.review)); $('cards').scrollIntoView({behavior:'smooth',block:'start'}); }
-});
-function scrollQ(){ $('quiz').scrollIntoView({block:'start'}) }
-function pick(k){
-  qLocked=true;
-  const i=qOrder[qPos], q=QUIZ[i]; answers[i]=k;
-  const ok=k===q.a;
-  document.querySelectorAll('#opts .opt').forEach((b,j)=>{
-    b.disabled=true;
-    if(j===q.a) b.classList.add('right');
-    else if(j===k) b.classList.add('wrong');
-  });
-  $('expl').innerHTML=`<div class="expl"><div class="v ${ok?'good':'bad'}">${ok?'答對了':'答錯了，正確答案是 '+L[q.a]}</div><div>${esc(q.e)}</div></div>`;
-  const last=qPos===qOrder.length-1;
-  $('qnext').innerHTML=`<button class="btn primary" id="q-next" type="button">${last?'看結果':'下一題'}</button>`;
-  renderTopics();
-}
-function renderResult(){
-  const total=QUIZ.length, right=QUIZ.filter((q,i)=>answers[i]===q.a).length;
-  const rows=TOPICS.map(t=>{
-    const qs=QUIZ.map((q,i)=>[q,i]).filter(([q])=>q.t===t.id);
-    const r=qs.filter(([q,i])=>answers[i]===q.a).length;
-    return {t,n:qs.length,r,w:qs.length-r};
-  });
-  const weak=rows.filter(r=>r.w>0).sort((a,b)=>(b.w/b.n)-(a.w/a.n)||b.w-a.w);
-  const wrongList=QUIZ.map((q,i)=>[q,i]).filter(([q,i])=>answers[i]!==q.a);
-  $('qbox').innerHTML=`<div class="score">${right} / ${total}</div>
-  <p>${weak.length?'下面是你的弱點主題，答錯比例高的排在前面。':'全部答對。可以再去看看名詞卡裡標了「不熟」的項目。'}</p>
-  <table class="wk"><tr><th>主題</th><th>答對</th><th></th></tr>${rows.map(r=>`<tr><td>${r.t.id} ${r.t.name}</td><td class="${r.w?'bad':''}">${r.r}/${r.n}</td><td><div class="bar"><div style="width:${r.r/r.n*100}%"></div></div></td></tr>`).join('')}</table>
-  ${weak.length?`<h3 style="margin-top:20px">先回頭看這些主題</h3><div class="presets">${weak.map(r=>`<button class="btn" type="button" data-review="${r.t.id}">${r.t.name}（錯 ${r.w}）</button>`).join('')}</div>`:''}
-  ${wrongList.length?`<h3 style="margin-top:20px">答錯的題目</h3>${wrongList.map(([q,i])=>`<div class="wrongq"><div class="q">${esc(q.q)}</div><div>你選：${answers[i]===null?'未作答':L[answers[i]]+'. '+esc(q.o[answers[i]])}</div><div>正確：${L[q.a]}. ${esc(q.o[q.a])}</div><div style="color:var(--muted)">${esc(q.e)}</div></div>`).join('')}`:''}
-  <div class="ctl" style="margin-top:16px">${wrongList.length?'<button class="btn primary" id="q-retry" type="button">只重做答錯的</button>':''}<button class="btn" id="q-again" type="button">全部重做</button></div>`;
-}
-
-/* ============ 啟動 ============ */
-setFilter(0); renderTopics(); renderQuiz();
-</script>
+<footer class="wrap"><p>管理學複習 · 內容整理自課本照片與期中考範圍，考前請以課本與老師講義為準。</p></footer>
 </body>
 </html>

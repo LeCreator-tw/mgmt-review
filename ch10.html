@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ch 10 Organizational Behavior: Individuals｜管理學複習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f6; --surface:#ffffff; --ink:#14201e; --muted:#4e5f5b; --line:#d3dedb;
+  --accent:#0d6b63; --accent-ink:#ffffff; --accent-soft:#e1f0ee;
+  --good:#1b7a45; --good-soft:#e2f3e8; --bad:#b0352b; --bad-soft:#f9e6e3; --warn:#8a5a00; --warn-soft:#fbf1da;
+  --font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --font-head:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0f1816; --surface:#16211f; --ink:#e6efed; --muted:#9fb0ac; --line:#2a3a37;
+    --accent:#4fc2b6; --accent-ink:#06201d; --accent-soft:#183531;
+    --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c; --warn:#e8bd6a; --warn-soft:#33290f;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--font-head);text-wrap:balance;line-height:1.35;margin:0}
+h1{font-size:28px}
+h2{font-size:22px}
+h3{font-size:17px}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header.wrap{padding-top:22px;padding-bottom:16px}
+.back{display:inline-block;font-size:14px;margin-bottom:10px;text-decoration:none}
+.back:hover{text-decoration:underline}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.sub{color:var(--muted);margin-top:6px;font-size:15px}
+.banner{margin-top:14px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:14px}
+.banner.gen{border-left-color:var(--warn);background:var(--warn-soft)}
+.route{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.route li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.route .n{flex:none;width:22px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.route a{color:inherit;text-decoration:none;font-weight:500}
+.route a:hover{text-decoration:underline}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+nav.chips .in{display:flex;gap:6px;max-width:720px;margin:0 auto;width:100%}
+nav.chips a{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--surface)}
+nav.chips a:hover{border-color:var(--accent);color:var(--accent)}
+section.block{padding:30px 0 6px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+/* terms */
+.tlist{margin-top:14px;border-top:1px solid var(--line)}
+.term{border-bottom:1px solid var(--line);padding:14px 0}
+.thead{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;width:100%;text-align:left;background:none;border:0;padding:0;cursor:default}
+.recall .thead{cursor:pointer}
+.en{font-weight:700;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.badge{font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:0 8px;line-height:20px;white-space:nowrap;margin-top:2px}
+.badge.sup{border-color:var(--warn);color:var(--warn)}
+.tbody{margin-top:6px}
+.tbody p{margin-top:4px}
+.tbody p.li{padding-left:1.1em;text-indent:-1.1em}
+.tbody .ex{color:var(--muted);font-size:15px;margin-top:8px}
+.tbody .kp{font-size:14px;margin-top:8px;color:var(--ink);background:var(--accent-soft);padding:6px 10px;border-radius:6px}
+.recall .tbody{display:none}
+.recall .term.open .tbody{display:block}
+.tools{display:flex;gap:6px;margin-top:8px}
+.mk{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.mk[aria-pressed="true"]{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);font-weight:700}
+/* compare */
+.cmp{margin-top:20px}
+.cmp h3{margin-bottom:8px}
+.cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.cmpt th{background:var(--accent-soft);font-weight:700}
+.cmpt th.rh{width:24%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt td{background:var(--surface)}
+.cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
+/* quiz */
+.qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.qbar>div{height:100%;background:var(--accent);transition:width .2s}
+.qtext{font-size:18px;font-weight:500;margin-top:18px;line-height:1.55}
+.opts{margin-top:14px;display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:11px 12px;min-height:48px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .l{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.right .l{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .l{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default;color:inherit}
+.fb{margin-top:14px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:15px}
+.fb b.ok{color:var(--good)} .fb b.no{color:var(--bad)}
+.result .big{font-family:var(--font-head);font-size:30px;margin-top:10px}
+.wlist{margin-top:14px;border-top:1px solid var(--line)}
+.wlist .w{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wlist .w .qq{font-weight:500}
+.wlist .w .aa{color:var(--good);margin-top:2px}
+.wlist .w .tt{color:var(--muted);font-size:14px;margin-top:4px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+ul.gaps{margin:10px 0 0;padding-left:1.2em}
+ul.gaps li{margin-top:6px}
+footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:10px}
+.pn a{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px;min-height:56px}
+.pn a:hover{border-color:var(--accent)}
+.pn a small{display:block;color:var(--muted)}
+.pn a.r{text-align:right}
+@media (max-width:420px){h1{font-size:25px}.qtext{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="wrap" id="top">
+<a class="back" href="./">← 總目錄</a>
+<div class="eyebrow">Chapter 10</div>
+<h1>Organizational Behavior: Individuals</h1>
+<p class="sub">個人行為：態度、OB 指標、人格、知覺與歸因、情緒智力</p>
+<div class="banner">這一章整理自你上傳的課本照片（〈管理學複習講義〉）。標「補充」的部分不在課本頁面內，考前請以課本與老師講義為準。</div>
+<ol class="route">
+  <li><span class="n">1</span><a href="#terms">先看 22 個名詞的說明</a></li>
+  <li><span class="n">2</span><a href="#compare">看易混淆比較</a></li>
+  <li><span class="n">3</span><a href="#quiz">英文測驗 9 題，看弱點名詞</a></li>
+</ol>
+</header>
+<nav class="chips" aria-label="頁面導覽"><div class="in"><a href="#terms">名詞</a><a href="#compare">易混淆</a><a href="#quiz">測驗</a><a href="#gaps">資料說明</a></div></nav>
+<main class="wrap">
+
+<section class="block" id="terms" aria-labelledby="terms-h">
+<h2 id="terms-h">1　名詞說明</h2>
+<p class="sub">名詞用英文，說明用中文。先讀懂，再去做下面的英文測驗。</p>
+<div class="ctl">
+  <button class="btn" id="recall" type="button" aria-pressed="false">遮住說明（自我測驗）</button>
+  <button class="btn" id="onlyunk" type="button" aria-pressed="false">只看標「不熟」的</button>
+</div>
+<p class="note" id="tnote">點名詞下方的「不熟」可以標記；標記只存在這支手機或這台電腦的瀏覽器。</p>
+<div class="tlist" id="tlist"></div>
+</section>
+
+<section class="block" id="compare" aria-labelledby="compare-h"><h2 id="compare-h">2　易混淆比較</h2><p class="sub">最容易寫反的名詞，並排看。</p><div class="cmp"><h3>三個態度成分</h3><table class="cmpt"><tr><th class="rh"></th><th>意思</th></tr><tr><th class="rh" scope="row">cognitive component</th><td>信念、意見與知識（你怎麼想）</td></tr><tr><th class="rh" scope="row">affective component</th><td>情緒或感覺（你感覺如何）</td></tr><tr><th class="rh" scope="row">behavioral component</th><td>以某種方式對某件事採取行動的意向</td></tr></table><p class="cn">例：「我相信吸菸有害健康」是 cognitive；「我討厭菸味」是 affective。</p></div><div class="cmp"><h3>internal ／ external attribution</h3><table class="cmpt"><tr><th class="rh"></th><th>internal</th><th>external</th></tr><tr><th class="rh" scope="row">原因來自</th><td>個人本身（能力、努力）</td><td>外在環境（運氣、他人）</td></tr><tr><th class="rh" scope="row">觀察的規律</th><td>low distinctiveness、low consensus、high consistency</td><td>high distinctiveness、high consensus、low consistency</td></tr></table></div></section>
+
+<section class="block" id="quiz" aria-labelledby="quiz-h">
+<h2 id="quiz-h">3　英文測驗</h2>
+<p class="sub">題目是英文，答完用中文解釋。最後會列出你的弱點名詞。</p>
+<div id="qbox"></div>
+</section>
+
+<section class="block" id="gaps" aria-labelledby="gaps-h">
+<h2 id="gaps-h">資料說明</h2>
+<ul class="gaps"><li>本章名詞整理自你上傳的課本照片；locus of control 與 OB 概念等有「補充」標記的是我加的。</li><li>歸因理論的三個判斷依據（distinctiveness、consensus、consistency）請看名詞卡與舊版互動圖。</li></ul>
+<p class="note" style="margin-top:14px">想看互動圖？歸因理論（attribution）與 locus of control 有互動圖版本，在舊版複習頁。 <a href="review.html#labs">打開互動圖</a></p>
+</section>
+</main>
+<footer class="wrap">
+<div class="pn"><a class="l" href="ch09.html"><small>上一章</small>Ch 9　Groups and Teams</a><a class="r" href="ch11.html"><small>下一章</small>Ch 11　Motivating Employees</a></div>
+<p style="margin-top:18px">管理學複習 · 內容整理自課本與期中考範圍，考前請以課本與老師講義為準。</p>
+</footer>
+<script>
+const D={"id": "ch10", "terms": [{"en": "OB indicators (6 terms)", "zh": "employee productivity（員工生產力）：同時衡量工作效率（efficiency）與效能（effectiveness）的績效指標。\nabsenteeism（缺勤）：沒有出勤上班。\nturnover（離職）：自願與非自願地永久離開組織。\norganizational citizenship behavior, OCB（組織公民行為）：見下一張卡。\njob satisfaction（工作滿意度）：員工對自己工作的整體態度。\nworkplace misbehavior（職場不當行為）：員工任何可能傷害組織或組織內個人的故意行為。", "ex": "", "key": "productivity 兩者都要看，不只是產出量；turnover 包含被解僱，缺勤只是暫時沒來；job satisfaction 是態度，不是行為；misbehavior 關鍵字是 intentional（故意）。", "mid": "", "tag": ""}, {"en": "organizational citizenship behavior (OCB)", "zh": "不屬於正式工作要求、由員工自行決定，但有助於組織有效運作的行為。", "ex": "主動協助新進同事。", "key": "關鍵字：自發、不在職責內。", "mid": "", "tag": ""}, {"en": "attitudes（三成分）", "zh": "對物件、人或事件的好惡評價，反映個人對某件事的感受。三成分：\n• cognitive component（認知成分）：個人持有的信念、意見、知識與資訊。\n• affective component（情感成分）：態度中的情緒或感覺部分。\n• behavioral component（行為成分）：對某人或某事採取特定行為的意圖。", "ex": "Tenesha 堅信吸菸有害健康（認知）；「我不喜歡 Carlo，因為他抽菸」（情感）；Tenesha 選擇避開 Carlo（行為）。", "key": "行為成分是「意圖」，不是已經發生的行為；認知與情感可以導向行為結果；平常說「態度不好」，多半只指情感成分。", "mid": "", "tag": ""}, {"en": "job involvement", "zh": "員工認同自己的工作、積極參與，並認為工作表現對自我價值很重要的程度。", "ex": "", "key": "對象是「工作」。", "mid": "", "tag": ""}, {"en": "organizational commitment", "zh": "員工對組織的取向，包含忠誠、認同並投入組織。", "ex": "", "key": "對象是「組織」。", "mid": "", "tag": ""}, {"en": "employee engagement", "zh": "員工與工作有連結、對工作滿意，並對工作充滿熱忱。", "ex": "", "key": "連結＋滿意＋熱忱。", "mid": "", "tag": ""}, {"en": "cognitive dissonance", "zh": "態度之間，或行為與態度之間，任何不相容或不一致的情形。", "ex": "（補充）認為吸菸有害，自己卻仍在抽菸。", "key": "失調讓人不舒服，人通常會設法降低不一致（補充）。", "mid": "", "tag": ""}, {"en": "MBTI", "zh": "Myers-Briggs Type Indicator（邁爾斯–布里格斯類型指標）：以四個人格維度區分不同人格類型的評量工具。\n四個維度（補充）：外向 E／內向 I、感覺 S／直覺 N、思考 T／情感 F、判斷 J／感知 P。", "ex": "", "key": "", "mid": "", "tag": ""}, {"en": "Big Five model", "zh": "檢視五項特質：extraversion（外向性）、agreeableness（親和性）、conscientiousness（盡責性）、emotional stability（情緒穩定性）、openness to experience（經驗開放性）。", "ex": "", "key": "", "mid": "", "tag": ""}, {"en": "locus of control", "zh": "（補充）人們相信自己能控制自身命運的程度。內控者（internal）相信結果由自己決定，外控者（external）認為結果由外在力量決定。", "ex": "", "key": "", "mid": "", "tag": ""}, {"en": "Machiavellianism (Mach)", "zh": "衡量人們務實、與人保持情感距離，並相信「目的可以合理化手段」的程度。", "ex": "", "key": "", "mid": "", "tag": ""}, {"en": "emotional intelligence (EI)", "zh": "注意並管理情緒線索與資訊的能力。書上形容它是一組非認知（noncognitive）的技能與能力，影響個人因應環境要求與壓力的能力。五個面向：\n1. self-awareness（自我覺察）：察覺自己正在感受什麼。\n2. self-management（自我管理）：管理自己的情緒與衝動。\n3. self-motivation（自我激勵）：面對挫折與失敗仍然堅持。\n4. empathy（同理心）：感知他人的感受。\n5. social skills（社交技巧）：適應並處理他人的情緒。", "ex": "", "key": "五個面向的順序要背；前三項對自己、後兩項對他人（記憶方式，補充）。了解自己情緒又擅長解讀他人情緒的人，在工作上可能更有效。", "mid": "", "tag": ""}, {"en": "Holland’s personality–job fit", "zh": "核心概念：人格與工作環境越吻合，員工越滿意、越不容易自願離職。六型取英文首字母可記成 RIASEC（補充）。\n• Realistic（實際型）：需要技能、體力與協調的身體活動\n• Investigative（研究型）：涉及思考、組織與理解的活動\n• Social（社會型）：協助與培育他人的活動\n• Conventional（傳統型）：有規則、有秩序、不模糊的活動\n• Enterprising（企業型）：能影響他人並取得權力的語言性活動\n• Artistic（藝術型）：模糊、無系統、可創意表達的活動", "ex": "範例職業：技工、農夫（Realistic）；生物學家、經濟學家（Investigative）；社工、教師（Social）；會計師、銀行櫃員（Conventional）；律師、公關專員（Enterprising）；畫家、作家（Artistic）。", "key": "", "mid": "", "tag": ""}, {"en": "assumed similarity", "zh": "觀察者對他人的知覺，受自己特質的影響大於受被觀察者特質的影響。", "ex": "（補充）自己很重視準時，就以為別人也一樣。", "key": "三者的差別在「看什麼」：assumed similarity 看自己、stereotyping 看群體、halo effect 看單一特徵。", "mid": "", "tag": ""}, {"en": "stereotyping", "zh": "依據我們對某個群體的看法，來評斷屬於該群體的個人。", "ex": "（補充）因為對方是某個群體的人，就預設他的能力。", "key": "三者的差別在「看什麼」：assumed similarity 看自己、stereotyping 看群體、halo effect 看單一特徵。", "mid": "", "tag": ""}, {"en": "halo effect", "zh": "只憑單一特徵就對一個人形成整體印象。", "ex": "（補充）面試者穿著得體，就認定他能力也很強。", "key": "三者的差別在「看什麼」：assumed similarity 看自己、stereotyping 看群體、halo effect 看單一特徵。", "mid": "", "tag": ""}, {"en": "attribution theory", "zh": "觀察他人的行為時，判斷原因是 internal attribution（內在歸因，個人本身）還是 external attribution（外在歸因，環境因素）。依三個觀察來判斷：\n• distinctiveness（獨特性）：此人在其他情境也這樣表現嗎？\n• consensus（共識性）：其他人在類似情境也這樣表現嗎？\n• consistency（一致性）：此人一貫這樣表現嗎？", "ex": "", "key": "低獨特性、低共識、高一致性 → 內在歸因。到「互動圖」切換看看。", "mid": "", "tag": ""}, {"en": "organizational behavior (OB)", "zh": "研究人們在組織中如何行動的學問，主要研究對象是 individual behavior 與 group behavior。目標是 explain、predict、influence behavior。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "job satisfaction", "zh": "員工對自己工作的整體態度。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "perception", "zh": "個人組織並詮釋感官印象，以賦予環境意義的過程。同一件事，不同人可能看到不同的東西。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "self-serving bias", "zh": "把成功歸因於自己的內在因素，把失敗歸因於外在因素。", "ex": "", "key": "與 attribution theory 一起考。", "mid": "", "tag": "補充"}, {"en": "fundamental attribution error", "zh": "評斷他人行為時，低估外在因素的影響，高估內在因素的影響。", "ex": "", "key": "", "mid": "", "tag": "補充"}], "quiz": [{"q": "Which is the best example of organizational citizenship behavior (OCB)?", "o": ["Volunteering to help a new coworker learn the job", "Finishing a report assigned by the manager", "Attending a mandatory safety training", "Taking an approved day off"], "a": 0, "why": "OCB 是不屬於正式工作要求、由員工自行決定，但有助於組織有效運作的行為。關鍵字：自發、不在職責內。例：主動協助新進同事。", "k": ""}, {"q": "Tenesha firmly believes that smoking is harmful to health. Which component of an attitude does this show?", "o": ["Emotional-stability component", "Cognitive component", "Affective component", "Behavioral component"], "a": 1, "why": "認知成分（cognitive）＝信念、意見、知識與資訊，例如 Tenesha 堅信吸菸有害健康。情感成分是「我不喜歡 Carlo，因為他抽菸」；行為成分是避開 Carlo 的意圖。", "k": ""}, {"q": "Which pattern of observations leads people to make an INTERNAL attribution?", "o": ["Low distinctiveness, low consensus, high consistency", "High distinctiveness, low consensus, low consistency", "High distinctiveness, high consensus, low consistency", "Low distinctiveness, high consensus, low consistency"], "a": 0, "why": "低獨特性、低共識、高一致性 → 內在歸因。高獨特性、高共識、低一致性則各自指向外在歸因。", "k": ""}, {"q": "Which of the following is NOT one of the five dimensions of emotional intelligence (EI)?", "o": ["Self-motivation", "Locus of control", "Social skills", "Empathy"], "a": 1, "why": "EI 五個面向是 self-awareness、self-management、self-motivation、empathy、social skills。locus of control（控制觀）屬於人格特質。", "k": ""}, {"q": "A manager assumes that his team values punctuality simply because he does. This is an example of:", "o": ["Assumed similarity", "Cognitive dissonance", "Halo effect", "Stereotyping"], "a": 0, "why": "assumed similarity：對他人的知覺受自己特質的影響較大，重點是「看自己」。stereotyping 看群體；halo effect 看單一特徵。", "k": ""}, {"q": "A person who believes outcomes are determined by their own actions has a(n) ______ locus of control.", "o": ["collective", "neutral", "internal", "external"], "a": 2, "why": "內控者相信結果由自己決定；外控者相信結果由命運或外在力量決定。", "k": "locus of control"}, {"q": "Forming an overall impression of a person based on a single characteristic is the ______.", "o": ["cognitive dissonance", "halo effect", "assumed similarity", "stereotyping"], "a": 1, "why": "halo effect＝只憑單一特徵就形成對一個人的整體印象。", "k": "halo effect"}, {"q": "Judging a person on the basis of your perception of the group to which that person belongs is ______.", "o": ["self-serving bias", "assumed similarity", "halo effect", "stereotyping"], "a": 3, "why": "stereotyping＝依據對某個群體的看法，來評斷屬於該群體的個人。", "k": "stereotyping"}, {"q": "An employee who feels that his actions contradict his attitudes feels ______.", "o": ["job involvement", "organizational commitment", "cognitive dissonance", "engagement"], "a": 2, "why": "cognitive dissonance＝態度之間，或行為與態度之間的不一致。", "k": "cognitive dissonance"}]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const MK='mgmt-marks-'+D.id;
+let marks=store.get(MK)||{};
+let recall=false, onlyUnk=false;
+
+/* ---- terms ---- */
+function para(txt){
+  return txt.split('\n').map(s=>/^[•·]/.test(s)||/^\d+\./.test(s)?`<p class="li">${esc(s)}</p>`:`<p>${esc(s)}</p>`).join('');
+}
+function renderTerms(){
+  const el=$('tlist'); let n=0;
+  el.className='tlist'+(recall?' recall':'');
+  el.innerHTML=D.terms.map((t,i)=>{
+    if(onlyUnk && !marks[i]) return '';
+    n++;
+    return `<article class="term" id="t${i}" data-i="${i}">
+      <button class="thead" type="button" aria-expanded="${recall?'false':'true'}"><span class="en">${esc(t.en)}</span>${t.mid?`<span class="badge">期中考 ${esc(t.mid)}</span>`:''}${t.tag?`<span class="badge sup">${esc(t.tag)}</span>`:''}</button>
+      <div class="tbody">${para(t.zh)}${t.ex?`<p class="ex">${esc(t.ex)}</p>`:''}${t.key?`<p class="kp">考點：${esc(t.key)}</p>`:''}</div>
+      <div class="tools"><button class="mk" type="button" data-mk="${i}" aria-pressed="${marks[i]?'true':'false'}">${marks[i]?'不熟（已標）':'不熟'}</button></div>
+    </article>`;
+  }).join('');
+  if(!n) el.innerHTML='<p class="note" style="padding:14px 0">目前沒有標「不熟」的名詞。</p>';
+}
+$('tlist').addEventListener('click',e=>{
+  const mk=e.target.closest('[data-mk]');
+  if(mk){const i=mk.dataset.mk; marks[i]=!marks[i]; if(!marks[i]) delete marks[i]; store.set(MK,marks); renderTerms(); return;}
+  const h=e.target.closest('.thead');
+  if(h && recall){const a=h.closest('.term'); a.classList.toggle('open'); h.setAttribute('aria-expanded',a.classList.contains('open'));}
+});
+$('recall').addEventListener('click',e=>{recall=!recall; e.currentTarget.setAttribute('aria-pressed',recall); renderTerms();});
+$('onlyunk').addEventListener('click',e=>{onlyUnk=!onlyUnk; e.currentTarget.setAttribute('aria-pressed',onlyUnk); renderTerms();});
+renderTerms();
+
+/* ---- quiz ---- */
+const L=['A','B','C','D'];
+let order=[...D.quiz.keys()], pos=0, locked=false, wrongSet=[], right=0, results={};
+function termFor(k){ if(!k) return null; const t=D.terms.find(x=>x.en===k); return t||null; }
+function renderQ(){
+  const box=$('qbox');
+  if(pos>=order.length){ return renderResult(); }
+  const q=D.quiz[order[pos]]; locked=false;
+  box.innerHTML=`<div class="qprog"><span>第 ${pos+1} / ${order.length} 題</span><span>答對 ${right}</span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${order.length}" aria-valuenow="${pos}"><div style="width:${pos/order.length*100}%"></div></div>
+  <p class="qtext" id="qtext">${esc(q.q)}</p>
+  <div class="opts" role="group" aria-labelledby="qtext">${q.o.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><span class="l">${L[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+  <div id="fbbox" aria-live="polite"></div>`;
+}
+function pick(i){
+  if(locked) return; locked=true;
+  const qi=order[pos], q=D.quiz[qi], ok=(i===q.a);
+  document.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true; if(j===q.a) b.classList.add('right'); else if(j===i) b.classList.add('wrong');});
+  if(ok) right++; else if(!wrongSet.includes(qi)) wrongSet.push(qi);
+  results[qi]=ok;
+  const last=(pos===order.length-1);
+  $('fbbox').innerHTML=`<div class="fb"><b class="${ok?'ok':'no'}">${ok?'答對了。':'答錯了。'}</b> 正確答案是 ${L[q.a]}。${esc(q.why)}</div><div class="ctl"><button class="btn primary" id="nextq" type="button">${last?'看結果':'下一題'}</button></div>`;
+  $('nextq').focus();
+}
+$('qbox').addEventListener('click',e=>{
+  const o=e.target.closest('.opt'); if(o){pick(+o.dataset.i); return;}
+  if(e.target.id==='nextq'){pos++; renderQ(); $('quiz').scrollIntoView({block:'start'}); return;}
+  if(e.target.id==='again'){order=[...D.quiz.keys()]; pos=0; right=0; wrongSet=[]; results={}; renderQ(); return;}
+  if(e.target.id==='retry'){order=[...wrongSet]; wrongSet=[]; pos=0; right=0; renderQ(); return;}
+});
+function renderResult(){
+  const total=order.length;
+  const wrongNow=order.filter(i=>results[i]===false);
+  let html=`<div class="result"><div class="qprog"><span>完成</span><span></span></div><div class="big">${right} / ${total}</div>
+  <p class="sub">${wrongNow.length?`有 ${wrongNow.length} 題答錯，下面列出題目與要回頭看的名詞。`:'全對。可以去下一章，或回到名詞區用「遮住說明」自我測驗。'}</p>`;
+  if(wrongNow.length){
+    html+='<div class="wlist">'+wrongNow.map(i=>{
+      const q=D.quiz[i], t=termFor(q.k);
+      const first=t?t.zh.split('\n')[0]:'';
+      return `<div class="w"><div class="qq">${esc(q.q)}</div><div class="aa">正確：${L[q.a]}　${esc(q.o[q.a])}</div>${t?`<div class="tt">回頭看：<a href="#t${D.terms.indexOf(t)}">${esc(t.en)}</a>　${esc(first)}</div>`:''}</div>`;
+    }).join('')+'</div>';
+  }
+  html+=`<div class="ctl">${wrongNow.length?'<button class="btn primary" id="retry" type="button">只重做答錯的</button>':''}<button class="btn" id="again" type="button">全部重做</button></div></div>`;
+  $('qbox').innerHTML=html;
+}
+renderQ();
+</script>
+</body>
+</html>

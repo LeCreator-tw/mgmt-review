@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ch 11 Motivating Employees｜管理學複習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f6; --surface:#ffffff; --ink:#14201e; --muted:#4e5f5b; --line:#d3dedb;
+  --accent:#0d6b63; --accent-ink:#ffffff; --accent-soft:#e1f0ee;
+  --good:#1b7a45; --good-soft:#e2f3e8; --bad:#b0352b; --bad-soft:#f9e6e3; --warn:#8a5a00; --warn-soft:#fbf1da;
+  --font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --font-head:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0f1816; --surface:#16211f; --ink:#e6efed; --muted:#9fb0ac; --line:#2a3a37;
+    --accent:#4fc2b6; --accent-ink:#06201d; --accent-soft:#183531;
+    --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c; --warn:#e8bd6a; --warn-soft:#33290f;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--font-head);text-wrap:balance;line-height:1.35;margin:0}
+h1{font-size:28px}
+h2{font-size:22px}
+h3{font-size:17px}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header.wrap{padding-top:22px;padding-bottom:16px}
+.back{display:inline-block;font-size:14px;margin-bottom:10px;text-decoration:none}
+.back:hover{text-decoration:underline}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.sub{color:var(--muted);margin-top:6px;font-size:15px}
+.banner{margin-top:14px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:14px}
+.banner.gen{border-left-color:var(--warn);background:var(--warn-soft)}
+.route{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.route li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.route .n{flex:none;width:22px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.route a{color:inherit;text-decoration:none;font-weight:500}
+.route a:hover{text-decoration:underline}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+nav.chips .in{display:flex;gap:6px;max-width:720px;margin:0 auto;width:100%}
+nav.chips a{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--surface)}
+nav.chips a:hover{border-color:var(--accent);color:var(--accent)}
+section.block{padding:30px 0 6px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+/* terms */
+.tlist{margin-top:14px;border-top:1px solid var(--line)}
+.term{border-bottom:1px solid var(--line);padding:14px 0}
+.thead{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;width:100%;text-align:left;background:none;border:0;padding:0;cursor:default}
+.recall .thead{cursor:pointer}
+.en{font-weight:700;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.badge{font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:0 8px;line-height:20px;white-space:nowrap;margin-top:2px}
+.badge.sup{border-color:var(--warn);color:var(--warn)}
+.tbody{margin-top:6px}
+.tbody p{margin-top:4px}
+.tbody p.li{padding-left:1.1em;text-indent:-1.1em}
+.tbody .ex{color:var(--muted);font-size:15px;margin-top:8px}
+.tbody .kp{font-size:14px;margin-top:8px;color:var(--ink);background:var(--accent-soft);padding:6px 10px;border-radius:6px}
+.recall .tbody{display:none}
+.recall .term.open .tbody{display:block}
+.tools{display:flex;gap:6px;margin-top:8px}
+.mk{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.mk[aria-pressed="true"]{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);font-weight:700}
+/* compare */
+.cmp{margin-top:20px}
+.cmp h3{margin-bottom:8px}
+.cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.cmpt th{background:var(--accent-soft);font-weight:700}
+.cmpt th.rh{width:24%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt td{background:var(--surface)}
+.cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
+/* quiz */
+.qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.qbar>div{height:100%;background:var(--accent);transition:width .2s}
+.qtext{font-size:18px;font-weight:500;margin-top:18px;line-height:1.55}
+.opts{margin-top:14px;display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:11px 12px;min-height:48px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .l{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.right .l{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .l{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default;color:inherit}
+.fb{margin-top:14px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:15px}
+.fb b.ok{color:var(--good)} .fb b.no{color:var(--bad)}
+.result .big{font-family:var(--font-head);font-size:30px;margin-top:10px}
+.wlist{margin-top:14px;border-top:1px solid var(--line)}
+.wlist .w{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wlist .w .qq{font-weight:500}
+.wlist .w .aa{color:var(--good);margin-top:2px}
+.wlist .w .tt{color:var(--muted);font-size:14px;margin-top:4px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+ul.gaps{margin:10px 0 0;padding-left:1.2em}
+ul.gaps li{margin-top:6px}
+footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:10px}
+.pn a{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px;min-height:56px}
+.pn a:hover{border-color:var(--accent)}
+.pn a small{display:block;color:var(--muted)}
+.pn a.r{text-align:right}
+@media (max-width:420px){h1{font-size:25px}.qtext{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="wrap" id="top">
+<a class="back" href="./">← 總目錄</a>
+<div class="eyebrow">Chapter 11</div>
+<h1>Motivating Employees</h1>
+<p class="sub">激勵：Herzberg、McClelland、工作特性模型、公平理論、期望理論</p>
+<div class="banner">這一章整理自你上傳的課本照片（〈管理學複習講義〉）。標「補充」的部分不在課本頁面內，考前請以課本與老師講義為準。</div>
+<ol class="route">
+  <li><span class="n">1</span><a href="#terms">先看 15 個名詞的說明</a></li>
+  <li><span class="n">2</span><a href="#compare">看易混淆比較</a></li>
+  <li><span class="n">3</span><a href="#quiz">英文測驗 8 題，看弱點名詞</a></li>
+</ol>
+</header>
+<nav class="chips" aria-label="頁面導覽"><div class="in"><a href="#terms">名詞</a><a href="#compare">易混淆</a><a href="#quiz">測驗</a><a href="#gaps">資料說明</a></div></nav>
+<main class="wrap">
+
+<section class="block" id="terms" aria-labelledby="terms-h">
+<h2 id="terms-h">1　名詞說明</h2>
+<p class="sub">名詞用英文，說明用中文。先讀懂，再去做下面的英文測驗。</p>
+<div class="ctl">
+  <button class="btn" id="recall" type="button" aria-pressed="false">遮住說明（自我測驗）</button>
+  <button class="btn" id="onlyunk" type="button" aria-pressed="false">只看標「不熟」的</button>
+</div>
+<p class="note" id="tnote">點名詞下方的「不熟」可以標記；標記只存在這支手機或這台電腦的瀏覽器。</p>
+<div class="tlist" id="tlist"></div>
+</section>
+
+<section class="block" id="compare" aria-labelledby="compare-h"><h2 id="compare-h">2　易混淆比較</h2><p class="sub">最容易寫反的名詞，並排看。</p><div class="cmp"><h3>motivators ／ hygiene factors</h3><table class="cmpt"><tr><th class="rh"></th><th>motivators</th><th>hygiene factors</th></tr><tr><th class="rh" scope="row">來自</th><td>工作本身</td><td>工作環境</td></tr><tr><th class="rh" scope="row">例子</th><td>achievement、recognition、responsibility</td><td>supervision、company policy、salary、working conditions</td></tr><tr><th class="rh" scope="row">效果</th><td>帶來滿意與激勵</td><td>只能防止不滿，不能真正激勵</td></tr></table><p class="cn">Herzberg：滿意的反面是「沒有滿意」，不滿意的反面是「沒有不滿意」。</p></div><div class="cmp"><h3>distributive ／ procedural justice</h3><table class="cmpt"><tr><th class="rh"></th><th>distributive justice</th><th>procedural justice</th></tr><tr><th class="rh" scope="row">公平的是</th><td>報酬的數量與分配</td><td>決定分配的程序</td></tr><tr><th class="rh" scope="row">一句話</th><td>我拿到的和別人比，公平嗎？</td><td>決定怎麼分的過程，公平嗎？</td></tr></table></div><div class="cmp"><h3>McClelland 三種需求</h3><table class="cmpt"><tr><th class="rh"></th><th>意思</th></tr><tr><th class="rh" scope="row">nAch</th><td>成就需求：想把事情做到最好</td></tr><tr><th class="rh" scope="row">nPow</th><td>權力需求：使他人以不然就不會有的方式行事</td></tr><tr><th class="rh" scope="row">nAff</th><td>親和需求：想要友善、親近的人際關係</td></tr></table></div></section>
+
+<section class="block" id="quiz" aria-labelledby="quiz-h">
+<h2 id="quiz-h">3　英文測驗</h2>
+<p class="sub">題目是英文，答完用中文解釋。最後會列出你的弱點名詞。</p>
+<div id="qbox"></div>
+</section>
+
+<section class="block" id="gaps" aria-labelledby="gaps-h">
+<h2 id="gaps-h">資料說明</h2>
+<ul class="gaps"><li>Herzberg、McClelland、JCM、equity、expectancy 整理自你上傳的課本照片。</li><li>Maslow、Theory X/Y、goal-setting、reinforcement 是我補的一般教材內容（標「補充」）。</li></ul>
+<p class="note" style="margin-top:14px">Herzberg 拖拉圖、期望理論互動圖，在舊版複習頁。 <a href="review.html#labs">打開互動圖</a></p>
+</section>
+</main>
+<footer class="wrap">
+<div class="pn"><a class="l" href="ch10.html"><small>上一章</small>Ch 10　Organizational Behavior: Individuals</a><a class="r" href="ch12.html"><small>下一章</small>Ch 12　Leadership</a></div>
+<p style="margin-top:18px">管理學複習 · 內容整理自課本與期中考範圍，考前請以課本與老師講義為準。</p>
+</footer>
+<script>
+const D={"id": "ch11", "terms": [{"en": "motivation", "zh": "個人為了達成目標所展現的努力強度、方向與持續性。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "motivators (Herzberg)", "zh": "激勵因子：achievement 成就、recognition 認可、work itself 工作本身、responsibility 責任、advancement 升遷、growth 成長。\n來自工作內容（job content）；增加工作滿意與激勵。", "ex": "", "key": "保健因子夠好，人只是不再不滿意，並不會因此被激勵；要激勵員工，得用激勵因子。滿意的相反是「沒有滿意」，不是不滿意。", "mid": "", "tag": ""}, {"en": "hygiene factors (Herzberg)", "zh": "保健因子：supervision 督導、company policy 公司政策、relationship with supervisor 與主管的關係、working conditions 工作條件、salary 薪資、relationship with peers 與同儕的關係、personal life 個人生活、relationship with employees 與部屬的關係、status 地位、security 工作保障。\n來自工作脈絡（job context）；可消除不滿意，但不會激勵人。", "ex": "", "key": "薪資、工作條件、公司政策都屬保健因子，薪資不是激勵因子，是最常混淆的地方。", "mid": "", "tag": ""}, {"en": "need for achievement (nAch)", "zh": "McClelland 三種需求都是後天習得（非天生）的，是工作中的主要動機。nAch（成就需求）：相對於一套標準，追求成功與卓越的驅力。三需求中研究最多。\n• 高 nAch 的人追求個人成就，而不是成功帶來的外在獎賞；想把事情做得比以前更好、更有效率。\n• 偏好三類條件：① 能個人負責找出問題解決方法的工作；② 對績效有快速且明確的回饋；③ 適度挑戰的目標。\n• 會避開他們認為太容易或太困難的任務。\n• 高 nAch 不一定是好管理者，尤其在大型組織：高成就者專注自己的成就，而好管理者強調幫助別人達成目標。\n• nAch 可以訓練：讓員工置身於有個人責任、回饋與適度風險的情境。", "ex": "", "key": "三需求都是「後天習得」；nAch 的三個偏好、以及「高 nAch 不等於好管理者」是常見題。", "mid": "", "tag": ""}, {"en": "nPow and nAff", "zh": "need for power, nPow（權力需求）：使他人以不然就不會有的方式行事的需要。\nneed for affiliation, nAff（親和需求）：渴望友善、親近的人際關係。\n講義只列出這兩項的名稱與定義。", "ex": "", "key": "三種需求（nAch、nPow、nAff）都是後天習得。", "mid": "", "tag": ""}, {"en": "Job Characteristics Model (JCM)", "zh": "三層結構：核心工作面向 → 關鍵心理狀態 → 個人與工作結果。\n• skill variety、task identity、task significance → experienced meaningfulness of the work（體驗到工作的意義）\n• autonomy → experienced responsibility for outcomes of the work（體驗到對工作成果的責任）\n• feedback → knowledge of the actual results of the work activities（了解工作的實際成果）\n結果：high internal work motivation、high-quality work performance、high satisfaction with the work、low absenteeism and turnover。\n調節變數：employee growth-need strength（員工成長需求強度），指個人對自尊與自我實現的渴望；成長需求越強的人，工作具備核心面向時，越容易產生這些心理狀態並正向回應。", "ex": "", "key": "五個核心面向分屬三種心理狀態：前三項→意義、autonomy→責任、feedback→知道成果。", "mid": "", "tag": ""}, {"en": "combine tasks", "zh": "工作再設計指引之一。combine tasks（合併任務）：把原本切得零碎的任務合併成較大、較完整的工作單元，主要用來提升 skill variety 與 task identity。（這個對應是從課本圖判讀，待對照課本確認）", "ex": "", "key": "這一項是「行動」，對應的是 JCM 的「核心工作面向」。", "mid": "", "tag": ""}, {"en": "equity theory", "zh": "員工會把自己工作的投入對產出比（input-to-outcome ratio），與相關他人的比率相比，再矯正任何不公平。\nreferent（比較對象）：個人拿來比較以評估公平的人、制度或自己（persons、systems、selves）。", "ex": "", "key": "比的是「比率」，不是絕對薪資。", "mid": "", "tag": ""}, {"en": "distributive justice", "zh": "對報酬的數量與在個人之間的分配是否公平的知覺。", "ex": "（補充）同組兩人付出差不多，卻拿到不同分數，是分配公平的問題。", "key": "看結果：分到多少。", "mid": "", "tag": ""}, {"en": "procedural justice", "zh": "對決定報酬分配所用程序是否公平的知覺。", "ex": "（補充）不清楚成績是怎麼評的，就是程序公平的問題。", "key": "看過程：怎麼決定的。", "mid": "", "tag": ""}, {"en": "expectancy theory", "zh": "Victor Vroom 提出：個人傾向以某種方式行動，取決於對「這個行動會帶來某個結果」的期望，以及「這個結果對自己的吸引力」。\n模型：individual effort → A → individual performance → B → organizational rewards → C → individual goals。\n• A＝effort–performance linkage（expectancy，期望）：我要多努力，才能達到某個績效水準？\n• B＝performance–reward linkage（instrumentality，工具性）：達到績效後，我能得到什麼報酬？\n• C＝attractiveness（valence，效價）：我有多想要那份報酬？", "ex": "", "key": "A＝expectancy、B＝instrumentality、C＝valence，三個名詞要和字母對應起來；任一環節很弱，動機就會降低（補充）。", "mid": "", "tag": ""}, {"en": "Maslow’s hierarchy of needs", "zh": "五層需求：physiological（生理）→ safety（安全）→ social（社會）→ esteem（尊重）→ self-actualization（自我實現）。一個層級被滿足後，下一層才成為主要動機。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "Theory X and Theory Y", "zh": "McGregor 的兩種假設：\n• Theory X：員工不喜歡工作，必須被控制與強迫\n• Theory Y：員工喜歡工作，可以自我引導與負責", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "goal-setting theory", "zh": "具體且有挑戰性的目標，加上回饋，會帶來比籠統目標更高的績效。", "ex": "", "key": "", "mid": "", "tag": "補充"}, {"en": "reinforcement theory", "zh": "行為是由結果決定的：被獎勵的行為會增加，被處罰或沒被強化的行為會減少。", "ex": "", "key": "", "mid": "", "tag": "補充"}], "quiz": [{"q": "According to Herzberg, which of the following is a hygiene factor?", "o": ["Recognition", "Achievement", "Growth", "Salary"], "a": 3, "why": "薪資屬於保健因子（hygiene factor），來自工作脈絡，可消除不滿意但不會激勵人。achievement、recognition、growth 都是激勵因子。薪資不是激勵因子，是最常混淆的地方。", "k": ""}, {"q": "Which of the following does a person with a high need for achievement (nAch) prefer?", "o": ["Very easy tasks that guarantee success", "Tasks whose results depend on luck rather than on the individual", "Work with personal responsibility, quick clear feedback, and moderately challenging goals", "Extremely difficult goals that are unlikely to be reached"], "a": 2, "why": "高 nAch 的人偏好：個人負責的工作、快速且明確的回饋、適度挑戰的目標，並會避開太容易或太困難的任務。", "k": ""}, {"q": "In the Job Characteristics Model, which core job dimension leads to the psychological state “experienced responsibility for outcomes of the work”?", "o": ["Skill variety", "Task significance", "Feedback", "Autonomy"], "a": 3, "why": "skill variety、task identity、task significance → 意義；autonomy → 責任；feedback → 知道成果。", "k": ""}, {"q": "In equity theory, employees compare their own input-to-outcome ratio with that of:", "o": ["The immediate supervisor", "A referent: a person, a system, or themselves", "The written job description", "The company’s average salary"], "a": 1, "why": "公平理論比的是「比率」，不是絕對薪資；比較對象 referent 有三種：persons、systems、selves。", "k": ""}, {"q": "In expectancy theory, the link between performance and organizational rewards is called:", "o": ["Equity", "Valence", "Expectancy", "Instrumentality"], "a": 3, "why": "A＝effort–performance（expectancy）；B＝performance–reward（instrumentality）；C＝attractiveness（valence）。", "k": ""}, {"q": "Which of Maslow’s needs is at the TOP of the hierarchy?", "o": ["Physiological", "Self-actualization", "Safety", "Esteem"], "a": 1, "why": "五層需求由下而上：physiological、safety、social、esteem、self-actualization。", "k": "Maslow’s hierarchy of needs"}, {"q": "Under Theory Y, managers assume that employees ______.", "o": ["avoid all responsibility", "work only for money", "can exercise self-direction", "dislike work and must be coerced"], "a": 2, "why": "Theory Y 認為員工喜歡工作，可以自我引導與負責。", "k": "Theory X and Theory Y"}, {"q": "Specific and challenging goals combined with feedback are the core of ______.", "o": ["goal-setting theory", "reinforcement theory", "equity theory", "expectancy theory"], "a": 0, "why": "goal-setting theory：具體、有挑戰性的目標加上回饋，績效較高。", "k": "goal-setting theory"}]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const MK='mgmt-marks-'+D.id;
+let marks=store.get(MK)||{};
+let recall=false, onlyUnk=false;
+
+/* ---- terms ---- */
+function para(txt){
+  return txt.split('\n').map(s=>/^[•·]/.test(s)||/^\d+\./.test(s)?`<p class="li">${esc(s)}</p>`:`<p>${esc(s)}</p>`).join('');
+}
+function renderTerms(){
+  const el=$('tlist'); let n=0;
+  el.className='tlist'+(recall?' recall':'');
+  el.innerHTML=D.terms.map((t,i)=>{
+    if(onlyUnk && !marks[i]) return '';
+    n++;
+    return `<article class="term" id="t${i}" data-i="${i}">
+      <button class="thead" type="button" aria-expanded="${recall?'false':'true'}"><span class="en">${esc(t.en)}</span>${t.mid?`<span class="badge">期中考 ${esc(t.mid)}</span>`:''}${t.tag?`<span class="badge sup">${esc(t.tag)}</span>`:''}</button>
+      <div class="tbody">${para(t.zh)}${t.ex?`<p class="ex">${esc(t.ex)}</p>`:''}${t.key?`<p class="kp">考點：${esc(t.key)}</p>`:''}</div>
+      <div class="tools"><button class="mk" type="button" data-mk="${i}" aria-pressed="${marks[i]?'true':'false'}">${marks[i]?'不熟（已標）':'不熟'}</button></div>
+    </article>`;
+  }).join('');
+  if(!n) el.innerHTML='<p class="note" style="padding:14px 0">目前沒有標「不熟」的名詞。</p>';
+}
+$('tlist').addEventListener('click',e=>{
+  const mk=e.target.closest('[data-mk]');
+  if(mk){const i=mk.dataset.mk; marks[i]=!marks[i]; if(!marks[i]) delete marks[i]; store.set(MK,marks); renderTerms(); return;}
+  const h=e.target.closest('.thead');
+  if(h && recall){const a=h.closest('.term'); a.classList.toggle('open'); h.setAttribute('aria-expanded',a.classList.contains('open'));}
+});
+$('recall').addEventListener('click',e=>{recall=!recall; e.currentTarget.setAttribute('aria-pressed',recall); renderTerms();});
+$('onlyunk').addEventListener('click',e=>{onlyUnk=!onlyUnk; e.currentTarget.setAttribute('aria-pressed',onlyUnk); renderTerms();});
+renderTerms();
+
+/* ---- quiz ---- */
+const L=['A','B','C','D'];
+let order=[...D.quiz.keys()], pos=0, locked=false, wrongSet=[], right=0, results={};
+function termFor(k){ if(!k) return null; const t=D.terms.find(x=>x.en===k); return t||null; }
+function renderQ(){
+  const box=$('qbox');
+  if(pos>=order.length){ return renderResult(); }
+  const q=D.quiz[order[pos]]; locked=false;
+  box.innerHTML=`<div class="qprog"><span>第 ${pos+1} / ${order.length} 題</span><span>答對 ${right}</span></div>
+  <div class="qbar" role="progressbar" aria-valuemin="0" aria-valuemax="${order.length}" aria-valuenow="${pos}"><div style="width:${pos/order.length*100}%"></div></div>
+  <p class="qtext" id="qtext">${esc(q.q)}</p>
+  <div class="opts" role="group" aria-labelledby="qtext">${q.o.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><span class="l">${L[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+  <div id="fbbox" aria-live="polite"></div>`;
+}
+function pick(i){
+  if(locked) return; locked=true;
+  const qi=order[pos], q=D.quiz[qi], ok=(i===q.a);
+  document.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true; if(j===q.a) b.classList.add('right'); else if(j===i) b.classList.add('wrong');});
+  if(ok) right++; else if(!wrongSet.includes(qi)) wrongSet.push(qi);
+  results[qi]=ok;
+  const last=(pos===order.length-1);
+  $('fbbox').innerHTML=`<div class="fb"><b class="${ok?'ok':'no'}">${ok?'答對了。':'答錯了。'}</b> 正確答案是 ${L[q.a]}。${esc(q.why)}</div><div class="ctl"><button class="btn primary" id="nextq" type="button">${last?'看結果':'下一題'}</button></div>`;
+  $('nextq').focus();
+}
+$('qbox').addEventListener('click',e=>{
+  const o=e.target.closest('.opt'); if(o){pick(+o.dataset.i); return;}
+  if(e.target.id==='nextq'){pos++; renderQ(); $('quiz').scrollIntoView({block:'start'}); return;}
+  if(e.target.id==='again'){order=[...D.quiz.keys()]; pos=0; right=0; wrongSet=[]; results={}; renderQ(); return;}
+  if(e.target.id==='retry'){order=[...wrongSet]; wrongSet=[]; pos=0; right=0; renderQ(); return;}
+});
+function renderResult(){
+  const total=order.length;
+  const wrongNow=order.filter(i=>results[i]===false);
+  let html=`<div class="result"><div class="qprog"><span>完成</span><span></span></div><div class="big">${right} / ${total}</div>
+  <p class="sub">${wrongNow.length?`有 ${wrongNow.length} 題答錯，下面列出題目與要回頭看的名詞。`:'全對。可以去下一章，或回到名詞區用「遮住說明」自我測驗。'}</p>`;
+  if(wrongNow.length){
+    html+='<div class="wlist">'+wrongNow.map(i=>{
+      const q=D.quiz[i], t=termFor(q.k);
+      const first=t?t.zh.split('\n')[0]:'';
+      return `<div class="w"><div class="qq">${esc(q.q)}</div><div class="aa">正確：${L[q.a]}　${esc(q.o[q.a])}</div>${t?`<div class="tt">回頭看：<a href="#t${D.terms.indexOf(t)}">${esc(t.en)}</a>　${esc(first)}</div>`:''}</div>`;
+    }).join('')+'</div>';
+  }
+  html+=`<div class="ctl">${wrongNow.length?'<button class="btn primary" id="retry" type="button">只重做答錯的</button>':''}<button class="btn" id="again" type="button">全部重做</button></div></div>`;
+  $('qbox').innerHTML=html;
+}
+renderQ();
+</script>
+</body>
+</html>
