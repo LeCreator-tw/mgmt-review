@@ -81,11 +81,30 @@ section.block{padding:30px 0 6px}
 .cmp{margin-top:20px}
 .cmp h3{margin-bottom:8px}
 .cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
-.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:break-word;word-break:normal}
 .cmpt th{background:var(--accent-soft);font-weight:700}
-.cmpt th.rh{width:24%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt th.rh{width:26%;background:var(--surface);font-size:13px;color:var(--muted)}
 .cmpt td{background:var(--surface)}
 .cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
+/* figures */
+.fig{margin-top:22px}
+.fig h3{margin-bottom:4px}
+.fig .ref{font-size:13px;color:var(--muted);margin-bottom:8px}
+.fig .fn{font-size:14px;color:var(--muted);margin-top:8px}
+.ftw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ftw .cmpt.wide{min-width:500px}
+.fx{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fxn{flex:1 1 120px;min-width:110px;background:var(--accent-soft);border:1px solid var(--accent);border-radius:10px;padding:10px 10px;text-align:center;overflow-wrap:anywhere}
+.fxn b{display:block;font-size:15px}
+.fxn span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.fxa{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:44px;color:var(--accent);font-size:12px;text-align:center}
+.fxa:before{content:"\2192";font-size:22px;line-height:1}
+.fxa i{font-style:normal;font-size:12px;max-width:110px;color:var(--muted)}
+@media (max-width:560px){.cmpt th.rh{width:34%}.fx{flex-direction:column;align-items:stretch}.fxn{flex:none}.fxa{flex-direction:row;gap:8px;min-height:30px}.fxa:before{content:"\2193"}.fxa i{max-width:none}}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fcol{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px}
+.fcol h4{font-size:15px;margin-bottom:6px;color:var(--accent)}
+.fcol ul{margin:0;padding-left:1.1em;font-size:15px}
 /* quiz */
 .qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
 .qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
@@ -129,11 +148,11 @@ footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14
 <div class="banner">這一章整理自你上傳的課本照片（〈管理學複習講義〉）。標「補充」的部分不在課本頁面內，考前請以課本與老師講義為準。</div>
 <ol class="route">
   <li><span class="n">1</span><a href="#terms">先看 22 個名詞的說明</a></li>
-  <li><span class="n">2</span><a href="#compare">看易混淆比較</a></li>
-  <li><span class="n">3</span><a href="#quiz">英文測驗 9 題，看弱點名詞</a></li>
+  <li><span class="n">2</span><a href="#compare">看易混淆比較</a></li><li><span class="n">3</span><a href="#figs">看 2 張課本圖表</a></li>
+  <li><span class="n">4</span><a href="#quiz">英文測驗 9 題，看弱點名詞</a></li>
 </ol>
 </header>
-<nav class="chips" aria-label="頁面導覽"><div class="in"><a href="#terms">名詞</a><a href="#compare">易混淆</a><a href="#quiz">測驗</a><a href="#gaps">資料說明</a></div></nav>
+<nav class="chips" aria-label="頁面導覽"><div class="in"><a href="#terms">名詞</a><a href="#compare">易混淆</a><a href="#figs">圖表</a><a href="#quiz">測驗</a><a href="#gaps">資料說明</a></div></nav>
 <main class="wrap">
 
 <section class="block" id="terms" aria-labelledby="terms-h">
@@ -147,17 +166,17 @@ footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14
 <div class="tlist" id="tlist"></div>
 </section>
 
-<section class="block" id="compare" aria-labelledby="compare-h"><h2 id="compare-h">2　易混淆比較</h2><p class="sub">最容易寫反的名詞，並排看。</p><div class="cmp"><h3>三個態度成分</h3><table class="cmpt"><tr><th class="rh"></th><th>意思</th></tr><tr><th class="rh" scope="row">cognitive component</th><td>信念、意見與知識（你怎麼想）</td></tr><tr><th class="rh" scope="row">affective component</th><td>情緒或感覺（你感覺如何）</td></tr><tr><th class="rh" scope="row">behavioral component</th><td>以某種方式對某件事採取行動的意向</td></tr></table><p class="cn">例：「我相信吸菸有害健康」是 cognitive；「我討厭菸味」是 affective。</p></div><div class="cmp"><h3>internal ／ external attribution</h3><table class="cmpt"><tr><th class="rh"></th><th>internal</th><th>external</th></tr><tr><th class="rh" scope="row">原因來自</th><td>個人本身（能力、努力）</td><td>外在環境（運氣、他人）</td></tr><tr><th class="rh" scope="row">觀察的規律</th><td>low distinctiveness、low consensus、high consistency</td><td>high distinctiveness、high consensus、low consistency</td></tr></table></div></section>
+<section class="block" id="compare" aria-labelledby="compare-h"><h2 id="compare-h">2　易混淆比較</h2><p class="sub">最容易寫反的名詞，並排看。</p><div class="cmp"><h3>三個態度成分</h3><table class="cmpt"><tr><th class="rh"></th><th>意思</th></tr><tr><th class="rh" scope="row">cognitive component</th><td>信念、意見與知識（你怎麼想）</td></tr><tr><th class="rh" scope="row">affective component</th><td>情緒或感覺（你感覺如何）</td></tr><tr><th class="rh" scope="row">behavioral component</th><td>以某種方式對某件事採取行動的意向</td></tr></table><p class="cn">例：「我相信吸菸有害健康」是 cognitive；「我討厭菸味」是 affective。</p></div><div class="cmp"><h3>internal ／ external attribution</h3><table class="cmpt"><tr><th class="rh"></th><th>internal</th><th>external</th></tr><tr><th class="rh" scope="row">原因來自</th><td>個人本身（能力、努力）</td><td>外在環境（運氣、他人）</td></tr><tr><th class="rh" scope="row">觀察的規律</th><td>low distinctiveness、low consensus、high consistency</td><td>high distinctiveness、high consensus、low consistency</td></tr></table></div></section><section class="block" id="figs" aria-labelledby="figs-h"><h2 id="figs-h">3　課本圖表</h2><p class="sub">你在課本上標記的表格與流程圖，我重畫成網頁版（不是課本原圖）。</p><div class="fig"><h3>Holland 人格與工作適配表</h3><p class="ref">Exhibit 10–2　Holland’s Personality–Job Fit（你有打勾）</p><div class="ftw"><table class="cmpt wide"><tr><th class="rh">Type（類型）</th><th>Personality characteristics（人格特質）</th><th>Sample occupations（例子職業）</th></tr><tr><th class="rh" scope="row">Realistic（偏好需要體力、技術與協調的活動）</th><td>Shy, genuine, persistent, stable, conforming, practical</td><td>Mechanic, drill press operator, assembly-line worker, farmer</td></tr><tr><th class="rh" scope="row">Investigative（偏好思考、組織、理解）</th><td>Analytical, original, curious, independent</td><td>Biologist, economist, mathematician, news reporter</td></tr><tr><th class="rh" scope="row">Social（偏好幫助、培養他人）</th><td>Sociable, friendly, cooperative, understanding</td><td>Social worker, teacher, counselor, clinical psychologist</td></tr><tr><th class="rh" scope="row">Conventional（偏好有規則、有秩序、不模糊的活動）</th><td>Conforming, efficient, practical, unimaginative, inflexible</td><td>Accountant, corporate manager, bank teller, file clerk</td></tr><tr><th class="rh" scope="row">Enterprising（偏好用言語影響他人、取得權力）</th><td>Self-confident, ambitious, energetic, domineering</td><td>Lawyer, real estate agent, public relations specialist, small business manager</td></tr><tr><th class="rh" scope="row">Artistic（偏好模糊、無系統、可創意表達的活動）</th><td>Imaginative, disorderly, idealistic, emotional, impractical</td><td>Painter, musician, writer, interior decorator</td></tr></table></div><p class="fn">人格與職業越匹配，滿意度越高、越不會主動離職。</p></div><div class="fig"><h3>歸因理論：三個觀察問題</h3><p class="ref">Exhibit 10–4　Attribution Theory（你有打勾）</p><div class="ftw"><table class="cmpt wide"><tr><th class="rh">Observation（觀察問題）</th><th>答「是」</th><th>答「否」</th></tr><tr><th class="rh" scope="row">Does the person behave this way in other situations?（他在別的情境也這樣嗎？）</th><td>Low distinctiveness → internal attribution</td><td>High distinctiveness → external attribution</td></tr><tr><th class="rh" scope="row">Do other people behave the same way in similar situations?（別人在類似情境也這樣嗎？）</th><td>High consensus → external attribution</td><td>Low consensus → internal attribution</td></tr><tr><th class="rh" scope="row">Does the person behave this way consistently?（他一直都這樣嗎？）</th><td>High consistency → internal attribution</td><td>Low consistency → external attribution</td></tr></table></div><p class="fn">記法：只有 consensus 是「是 → external」，其他兩個「是 → internal」。</p></div></section>
 
 <section class="block" id="quiz" aria-labelledby="quiz-h">
-<h2 id="quiz-h">3　英文測驗</h2>
+<h2 id="quiz-h">4　英文測驗</h2>
 <p class="sub">題目是英文，答完用中文解釋。最後會列出你的弱點名詞。</p>
 <div id="qbox"></div>
 </section>
 
 <section class="block" id="gaps" aria-labelledby="gaps-h">
 <h2 id="gaps-h">資料說明</h2>
-<ul class="gaps"><li>本章名詞整理自你上傳的課本照片；locus of control 與 OB 概念等有「補充」標記的是我加的。</li><li>歸因理論的三個判斷依據（distinctiveness、consensus、consistency）請看名詞卡與舊版互動圖。</li></ul>
+<ul class="gaps"><li>本章名詞整理自你上傳的課本照片；locus of control 與 OB 概念等有「補充」標記的是我加的。</li><li>歸因理論的三個判斷依據（distinctiveness、consensus、consistency）請看名詞卡與舊版互動圖。</li><li>「課本圖表」是依照你標記的課本圖表重畫成網頁，文字用英文原詞加中文說明，不是課本原圖；考前請對照課本。</li></ul>
 <p class="note" style="margin-top:14px">想看互動圖？歸因理論（attribution）與 locus of control 有互動圖版本，在舊版複習頁。 <a href="review.html#labs">打開互動圖</a></p>
 </section>
 </main>
