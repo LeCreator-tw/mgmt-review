@@ -81,11 +81,30 @@ section.block{padding:30px 0 6px}
 .cmp{margin-top:20px}
 .cmp h3{margin-bottom:8px}
 .cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
-.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:break-word;word-break:normal}
 .cmpt th{background:var(--accent-soft);font-weight:700}
-.cmpt th.rh{width:24%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt th.rh{width:26%;background:var(--surface);font-size:13px;color:var(--muted)}
 .cmpt td{background:var(--surface)}
 .cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
+/* figures */
+.fig{margin-top:22px}
+.fig h3{margin-bottom:4px}
+.fig .ref{font-size:13px;color:var(--muted);margin-bottom:8px}
+.fig .fn{font-size:14px;color:var(--muted);margin-top:8px}
+.ftw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ftw .cmpt.wide{min-width:500px}
+.fx{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fxn{flex:1 1 120px;min-width:110px;background:var(--accent-soft);border:1px solid var(--accent);border-radius:10px;padding:10px 10px;text-align:center;overflow-wrap:anywhere}
+.fxn b{display:block;font-size:15px}
+.fxn span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.fxa{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:44px;color:var(--accent);font-size:12px;text-align:center}
+.fxa:before{content:"\2192";font-size:22px;line-height:1}
+.fxa i{font-style:normal;font-size:12px;max-width:110px;color:var(--muted)}
+@media (max-width:560px){.cmpt th.rh{width:34%}.fx{flex-direction:column;align-items:stretch}.fxn{flex:none}.fxa{flex-direction:row;gap:8px;min-height:30px}.fxa:before{content:"\2193"}.fxa i{max-width:none}}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fcol{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px}
+.fcol h4{font-size:15px;margin-bottom:6px;color:var(--accent)}
+.fcol ul{margin:0;padding-left:1.1em;font-size:15px}
 /* quiz */
 .qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
 .qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
@@ -139,6 +158,7 @@ footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14
 <header class="wrap" id="top">
 <h1>管理學複習</h1>
 <p class="sub">所有頁面都從這裡進去。每一章先用中文解釋英文名詞，再用英文選擇題測驗；最後有一頁期中考題與答案。不用登入。</p>
+<a class="feat" href="final50.html"><b>總複習 50 題（Ch1–Ch7）</b><span>全部是英文選擇題，每題有中文解釋。做完會列出各章正確率和錯題，也可以只重做錯的題目。</span></a>
 <a class="feat" href="midterm.html"><b>期中考題：50 題與答案（背這頁就好）</b><span>期末有 10 題出自期中考。可以點選項練習，也可以切到「背誦版」直接看題目與答案。</span></a>
 <a class="feat" href="review.html"><b>七主題互動複習（舊版）</b><span>含 60 張名詞卡與四張互動圖（Herzberg 拖曳、歸因理論、期望理論、控制），以及 25 題測驗。</span></a>
 <div class="banner">這裡只放期末考範圍的 7 章。期中考範圍不做章節，只有一頁期中考題，直接背題目與答案。章節順序是我依課本排的，不是老師的心智圖順序。</div>
@@ -147,12 +167,12 @@ footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14
 <section class="block" aria-labelledby="ch-h">
 <h2 id="ch-h">章節（共 7 章）</h2>
 <div class="cl">
-<a class="cr" href="ch07.html"><span class="cnum">1</span><span class="cm"><div class="cn1">Human Resource Management</div><div class="cn2">人力資源管理與職權：責任與職權、人力規劃、工作分析、職務說明與資格、甄選工具的信度與效度</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">17 名詞<br>9 題</span></a>
-<a class="cr" href="ch09.html"><span class="cnum">2</span><span class="cm"><div class="cn1">Groups and Teams</div><div class="cn2">團體與團隊：團體發展五階段、從眾、社會性閒散、工作團隊</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">13 名詞<br>8 題</span></a>
+<a class="cr" href="ch07.html"><span class="cnum">1</span><span class="cm"><div class="cn1">Human Resource Management</div><div class="cn2">人力資源管理與職權：責任與職權、人力規劃、工作分析、職務說明與資格、甄選工具的信度與效度</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">18 名詞<br>9 題</span></a>
+<a class="cr" href="ch09.html"><span class="cnum">2</span><span class="cm"><div class="cn1">Groups and Teams</div><div class="cn2">團體與團隊：團體發展五階段、從眾、社會性閒散、工作團隊</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">14 名詞<br>8 題</span></a>
 <a class="cr" href="ch10.html"><span class="cnum">3</span><span class="cm"><div class="cn1">Organizational Behavior: Individuals</div><div class="cn2">個人行為：態度、OB 指標、人格、知覺與歸因、情緒智力</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">22 名詞<br>9 題</span></a>
-<a class="cr" href="ch11.html"><span class="cnum">4</span><span class="cm"><div class="cn1">Motivating Employees</div><div class="cn2">激勵：Herzberg、McClelland、工作特性模型、公平理論、期望理論</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">15 名詞<br>8 題</span></a>
+<a class="cr" href="ch11.html"><span class="cnum">4</span><span class="cm"><div class="cn1">Motivating Employees</div><div class="cn2">激勵：Herzberg、McClelland、工作特性模型、公平理論、期望理論</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">16 名詞<br>8 題</span></a>
 <a class="cr" href="ch12.html"><span class="cnum">5</span><span class="cm"><div class="cn1">Leadership</div><div class="cn2">領導：領導者特質、路徑–目標理論、LMX、交易型與轉換型領導</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">12 名詞<br>7 題</span></a>
-<a class="cr" href="ch13.html"><span class="cnum">6</span><span class="cm"><div class="cn1">Communication</div><div class="cn2">溝通：溝通流程、非正式溝通、資訊過載、行話、主動傾聽</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">9 名詞<br>6 題</span></a>
+<a class="cr" href="ch13.html"><span class="cnum">6</span><span class="cm"><div class="cn1">Communication</div><div class="cn2">溝通：溝通流程、非正式溝通、資訊過載、行話、主動傾聽</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">11 名詞<br>6 題</span></a>
 <a class="cr" href="ch14.html"><span class="cnum">7</span><span class="cm"><div class="cn1">Controlling</div><div class="cn2">控制：控制流程、事前、同步、事後控制</div><div style="margin-top:4px"><span class="tagp">課本照片</span></div></span><span class="cs">7 名詞<br>6 題<br>Q19</span></a>
 </div>
 </section>
