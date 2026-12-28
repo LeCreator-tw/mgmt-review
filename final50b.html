@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>總複習 50 題（第二回）｜管理學複習</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f6; --surface:#ffffff; --ink:#14201e; --muted:#4e5f5b; --line:#d3dedb;
+  --accent:#0d6b63; --accent-ink:#ffffff; --accent-soft:#e1f0ee;
+  --good:#1b7a45; --good-soft:#e2f3e8; --bad:#b0352b; --bad-soft:#f9e6e3; --warn:#8a5a00; --warn-soft:#fbf1da;
+  --font-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --font-head:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0f1816; --surface:#16211f; --ink:#e6efed; --muted:#9fb0ac; --line:#2a3a37;
+    --accent:#4fc2b6; --accent-ink:#06201d; --accent-soft:#183531;
+    --good:#5fcf8c; --good-soft:#12301f; --bad:#f0857a; --bad-soft:#3a1f1c; --warn:#e8bd6a; --warn-soft:#33290f;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--font-head);text-wrap:balance;line-height:1.35;margin:0}
+h1{font-size:28px}
+h2{font-size:22px}
+h3{font-size:17px}
+p{margin:0}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header.wrap{padding-top:22px;padding-bottom:16px}
+.back{display:inline-block;font-size:14px;margin-bottom:10px;text-decoration:none}
+.back:hover{text-decoration:underline}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.sub{color:var(--muted);margin-top:6px;font-size:15px}
+.banner{margin-top:14px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:14px}
+.banner.gen{border-left-color:var(--warn);background:var(--warn-soft)}
+.route{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.route li{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.route .n{flex:none;width:22px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.route a{color:inherit;text-decoration:none;font-weight:500}
+.route a:hover{text-decoration:underline}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+nav.chips .in{display:flex;gap:6px;max-width:720px;margin:0 auto;width:100%}
+nav.chips a{flex:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:var(--surface)}
+nav.chips a:hover{border-color:var(--accent);color:var(--accent)}
+section.block{padding:30px 0 6px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:500}
+/* terms */
+.tlist{margin-top:14px;border-top:1px solid var(--line)}
+.term{border-bottom:1px solid var(--line);padding:14px 0}
+.thead{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;width:100%;text-align:left;background:none;border:0;padding:0;cursor:default}
+.recall .thead{cursor:pointer}
+.en{font-weight:700;font-size:17px;color:var(--ink);overflow-wrap:anywhere}
+.badge{font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:0 8px;line-height:20px;white-space:nowrap;margin-top:2px}
+.badge.sup{border-color:var(--warn);color:var(--warn)}
+.tbody{margin-top:6px}
+.tbody p{margin-top:4px}
+.tbody p.li{padding-left:1.1em;text-indent:-1.1em}
+.tbody .ex{color:var(--muted);font-size:15px;margin-top:8px}
+.tbody .kp{font-size:14px;margin-top:8px;color:var(--ink);background:var(--accent-soft);padding:6px 10px;border-radius:6px}
+.recall .tbody{display:none}
+.recall .term.open .tbody{display:block}
+.tools{display:flex;gap:6px;margin-top:8px}
+.mk{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.mk[aria-pressed="true"]{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);font-weight:700}
+/* compare */
+.cmp{margin-top:20px}
+.cmp h3{margin-bottom:8px}
+.cmpt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.cmpt th,.cmpt td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;overflow-wrap:break-word;word-break:normal}
+.cmpt th{background:var(--accent-soft);font-weight:700}
+.cmpt th.rh{width:26%;background:var(--surface);font-size:13px;color:var(--muted)}
+.cmpt td{background:var(--surface)}
+.cmp .cn{font-size:14px;color:var(--muted);margin-top:8px}
+/* figures */
+.fig{margin-top:22px}
+.fig h3{margin-bottom:4px}
+.fig .ref{font-size:13px;color:var(--muted);margin-bottom:8px}
+.fig .fn{font-size:14px;color:var(--muted);margin-top:8px}
+.ftw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ftw .cmpt.wide{min-width:500px}
+.fx{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.fxn{flex:1 1 120px;min-width:110px;background:var(--accent-soft);border:1px solid var(--accent);border-radius:10px;padding:10px 10px;text-align:center;overflow-wrap:anywhere}
+.fxn b{display:block;font-size:15px}
+.fxn span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.fxa{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:44px;color:var(--accent);font-size:12px;text-align:center}
+.fxa:before{content:"\2192";font-size:22px;line-height:1}
+.fxa i{font-style:normal;font-size:12px;max-width:110px;color:var(--muted)}
+@media (max-width:560px){.cmpt th.rh{width:34%}.fx{flex-direction:column;align-items:stretch}.fxn{flex:none}.fxa{flex-direction:row;gap:8px;min-height:30px}.fxa:before{content:"\2193"}.fxa i{max-width:none}}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fcol{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px}
+.fcol h4{font-size:15px;margin-bottom:6px;color:var(--accent)}
+.fcol ul{margin:0;padding-left:1.1em;font-size:15px}
+/* quiz */
+.qprog{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:14px;font-variant-numeric:tabular-nums}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:6px}
+.qbar>div{height:100%;background:var(--accent);transition:width .2s}
+.qtext{font-size:18px;font-weight:500;margin-top:18px;line-height:1.55}
+.opts{margin-top:14px;display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:11px 12px;min-height:48px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .l{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:13px;font-weight:700}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.right .l{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .l{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt:disabled{cursor:default;color:inherit}
+.fb{margin-top:14px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);font-size:15px}
+.fb b.ok{color:var(--good)} .fb b.no{color:var(--bad)}
+.result .big{font-family:var(--font-head);font-size:30px;margin-top:10px}
+.wlist{margin-top:14px;border-top:1px solid var(--line)}
+.wlist .w{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wlist .w .qq{font-weight:500}
+.wlist .w .aa{color:var(--good);margin-top:2px}
+.wlist .w .tt{color:var(--muted);font-size:14px;margin-top:4px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+ul.gaps{margin:10px 0 0;padding-left:1.2em}
+ul.gaps li{margin-top:6px}
+footer.wrap{padding-top:30px;padding-bottom:50px;color:var(--muted);font-size:14px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:10px}
+.pn a{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;text-decoration:none;color:var(--ink);font-size:14px;min-height:56px}
+.pn a:hover{border-color:var(--accent)}
+.pn a small{display:block;color:var(--muted)}
+.pn a.r{text-align:right}
+@media (max-width:420px){h1{font-size:25px}.qtext{font-size:17px}}
+
+.meta{font-size:14px;color:var(--accent);font-weight:700;margin-top:18px}
+.meta + .qtext{margin-top:4px}
+.foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.st{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px;font-variant-numeric:tabular-nums}
+.st th,.st td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left}
+.st td.r,.st th.r{text-align:right}
+.st tr.low td{color:var(--bad);font-weight:700}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="back" href="./">← 回總目錄</a>
+<h1>總複習 50 題（第二回）</h1>
+<p class="sub">Ch1 到 Ch7，全新的 50 題英文選擇題，和第一回不重複，每題答完馬上看中文解釋。做到一半可以關掉，下次在同一個瀏覽器會接著做。</p>
+</header>
+<main class="wrap">
+<div class="ctl" role="group" aria-label="選擇範圍" id="scope"></div>
+<section id="quiz" class="block" aria-label="測驗" style="padding-top:10px"></section>
+</main>
+<footer class="wrap"><p>題目依課本照片裡的內容出題，不含標「補充」的名詞。考前請以課本與老師講義為準。</p></footer>
+<script>
+const D=[{"c": 1, "k": "employment planning", "q": "A hospital is opening a new building. Before it starts hiring, managers work out how many nurses and doctors it will need and when. This is ______.", "o": ["job analysis", "human resource inventory", "employment planning", "staff authority"], "a": 2, "w": "先算出需要多少人、什麼人、什麼時候，是 employment planning。job analysis 只分析「一個職位」的工作內容。"}, {"c": 1, "k": "job analysis", "q": "An HR specialist observes and interviews workers in order to define one job and the behaviors needed to perform it. This assessment is called ______.", "o": ["employment planning", "human resource inventory", "job analysis", "job involvement"], "a": 2, "w": "界定「一個職位」和所需的行為，是 job analysis。如果是估算整間公司要多少人，才是 employment planning。"}, {"c": 1, "k": "authority 與 responsibility", "q": "Which statement is correct?", "o": ["Authority and responsibility have the same meaning", "Responsibility is the right to give orders to others", "Authority is an obligation to perform assigned duties", "Responsibility is an obligation to perform assigned duties"], "a": 3, "w": "responsibility 是義務（obligation），authority 是權利（right）。把兩個對調的說法都是錯的。"}, {"c": 1, "k": "line authority", "q": "An HR manager gives a work order to her own HR assistant. What kind of authority does she have over this assistant?", "o": ["Shared authority", "No authority", "Line authority", "Staff authority"], "a": 2, "w": "她是在指揮自己的直屬部屬，所以是 line authority。她對「其他部門」的員工提供建議時，才是 staff authority。"}, {"c": 1, "k": "family-friendly benefits", "q": "A company offers flexible schedules so that employees can balance work and family life. This is an example of ______.", "o": ["procedural justice", "family-friendly benefits", "job specification", "organizational commitment"], "a": 1, "w": "用彈性排班照顧 work/life balance，是 family-friendly benefits。"}, {"c": 1, "k": "validity", "q": "Salespeople who scored high on a hiring test later sold more than those who scored low. This is evidence of the test's ______.", "o": ["validity", "credibility", "valence", "reliability"], "a": 0, "w": "分數和之後的工作績效有關聯，是 validity。reliability 只看每次分數是否一致。"}, {"c": 1, "k": "job specification", "q": "Which sentence belongs in a job specification?", "o": ["At least three years of nursing experience is required.", "The nurse prepares medicine and explains how to use it.", "The nurse checks each patient's temperature twice a day.", "The nurse updates patient records after every visit."], "a": 0, "w": "job specification 寫的是「人」要有的條件，例如經驗。其他三句都在寫「工作」要做什麼，是 job description。"}, {"c": 2, "k": "五階段順序", "q": "Which stage of group development comes right after storming?", "o": ["Forming", "Adjourning", "Performing", "Norming"], "a": 3, "w": "順序是 forming、storming、norming、performing、adjourning。先吵過，才會有默契。"}, {"c": 2, "k": "Forming", "q": "Students have just been put into a group. They are polite, and no one is sure who will lead. This is the ______ stage.", "o": ["performing", "storming", "norming", "forming"], "a": 3, "w": "剛成立、大家都不確定，是 forming。還沒有衝突，所以不是 storming。"}, {"c": 2, "k": "Performing", "q": "The group's structure is accepted by everyone, and members put their energy into the task itself. This is the ______ stage.", "o": ["norming", "performing", "adjourning", "forming"], "a": 1, "w": "重點是把精力放在完成任務，所以是 performing。norming 的重點是建立關係和共同規範。"}, {"c": 2, "k": "free rider", "q": "Zack does almost nothing in the project but gets the same grade as the rest of his group. Zack is a ______.", "o": ["staff manager", "free rider", "referent", "transactional leader"], "a": 1, "w": "不出力又分享成果的人，是 free rider（搭便車者），和 social loafing 有關。"}, {"c": 2, "k": "Asch 從眾實驗", "q": "In the Asch study, other group members gave wrong answers on purpose. What were the researchers trying to find out?", "o": ["Whether a person would go along with the group", "Whether large groups finish tasks faster", "Whether groups can choose a good leader", "Whether a person would work less in a group"], "a": 0, "w": "Asch 研究的是 conformity：人會不會為了配合團體，說出錯的答案。在團體裡少出力是 social loafing。"}, {"c": 2, "k": "work team", "q": "Members have complementary skills, share responsibility for the results, and create positive synergy. They are a ______.", "o": ["forming group", "work group", "staff department", "work team"], "a": 3, "w": "complementary、共同負責、positive synergy，三個都是 work team 的特徵。"}, {"c": 2, "k": "work group", "q": "Five regional managers meet once a month only to share information. Each is responsible only for his or her own region. They are a ______.", "o": ["work group", "work team", "temporary team", "free-riding group"], "a": 0, "w": "只是分享資訊，而且各自負責，是 work group。work team 要有共同目標，也要一起負責。"}, {"c": 3, "k": "job involvement", "q": "\"My work is a big part of who I am, but I don't care which company I work for.\" This person is high in ______.", "o": ["job involvement", "organizational commitment", "cognitive dissonance", "need for affiliation"], "a": 0, "w": "他在意的是「工作」，不在意「公司」，所以是 job involvement，不是 organizational commitment。"}, {"c": 3, "k": "organizational commitment", "q": "Nora turns down better-paid offers because she is loyal to her company and identifies with it. She is high in ______.", "o": ["need for power", "organizational commitment", "openness to experience", "job involvement"], "a": 1, "w": "對象是 company，而且忠誠，所以是 organizational commitment。"}, {"c": 3, "k": "cognitive component", "q": "\"I believe that my pay is lower than the market average.\" Which component of an attitude is this?", "o": ["Behavioral", "Cognitive", "Agreeable", "Affective"], "a": 1, "w": "believe 是想法或信念，所以是 cognitive。如果說「我很氣薪水太低」是 affective，「我要換工作」是 behavioral。"}, {"c": 3, "k": "turnover", "q": "Which of the following is an example of turnover?", "o": ["An employee misses one day because of a cold", "An employee takes a two-week vacation", "An employee leaves the company permanently", "An employee arrives ten minutes late"], "a": 2, "w": "turnover 是「永久」離開組織，自願或被解僱都算。只是沒來上班是 absenteeism。"}, {"c": 3, "k": "workplace misbehavior", "q": "An angry employee damages office equipment on purpose. This is called ______.", "o": ["workplace misbehavior", "absenteeism", "organizational citizenship behavior", "social loafing"], "a": 0, "w": "關鍵字是 on purpose（故意）。故意傷害組織或同事，是 workplace misbehavior。"}, {"c": 3, "k": "Holland 人格與工作", "q": "A person likes work with clear rules, order, and no ambiguity, such as being a bank teller. Which Holland type is this?", "o": ["Artistic", "Investigative", "Enterprising", "Conventional"], "a": 3, "w": "有規則、有秩序，是 conventional，例如銀行櫃員和會計師。enterprising 是用說話影響別人，例如律師。"}, {"c": 3, "k": "Big Five", "q": "Which of the following is one of the Big Five personality traits?", "o": ["Proneness to guilt", "Conscientiousness", "Empathy", "Machiavellianism"], "a": 1, "w": "Big Five 是 extraversion、agreeableness、conscientiousness、emotional stability、openness。proneness to guilt 是領導特質，empathy 是情緒智力。"}, {"c": 3, "k": "情緒智力", "q": "Ivan failed the license exam twice, but he keeps studying and tries again. Which dimension of emotional intelligence is this?", "o": ["Empathy", "Self-awareness", "Self-motivation", "Social skills"], "a": 2, "w": "遇到挫折還是堅持，是 self-motivation。"}, {"c": 3, "k": "halo effect", "q": "An applicant graduated from a famous university, so the interviewer decides he must be excellent in every way. This is the ______.", "o": ["Asch effect", "grapevine effect", "assumed similarity effect", "halo effect"], "a": 3, "w": "只憑一個特徵（名校），就對整個人下結論，是 halo effect。"}, {"c": 3, "k": "歸因理論", "q": "Anna is polite to everyone, but she was rude to one customer today. Her behavior shows ______.", "o": ["high distinctiveness, which suggests an external cause", "high distinctiveness, which suggests an internal cause", "low distinctiveness, which suggests an internal cause", "low distinctiveness, which suggests an external cause"], "a": 0, "w": "平常都不會這樣，只有這次特別，是 high distinctiveness，表示可能是環境的原因（例如那位客人很過分），所以是 external。"}, {"c": 4, "k": "JCM：skill variety", "q": "A journalist interviews people, writes stories, takes photos, and edits videos. This job is high in ______.", "o": ["feedback", "skill variety", "autonomy", "task identity"], "a": 1, "w": "用到很多種不同的技能，是 skill variety。從頭到尾完成一件才是 task identity，自己決定做法才是 autonomy。"}, {"c": 4, "k": "JCM：task identity", "q": "A web designer completes an entire website from beginning to end. This job is high in ______.", "o": ["feedback", "task identity", "task significance", "skill variety"], "a": 1, "w": "from beginning to end、entire，表示完成一件完整的工作，是 task identity。"}, {"c": 4, "k": "JCM：task significance", "q": "A paramedic knows that her work has a big effect on other people's lives. This job is high in ______.", "o": ["task identity", "autonomy", "skill variety", "task significance"], "a": 3, "w": "對別人的生活有重大影響，是 task significance。"}, {"c": 4, "k": "JCM：autonomy", "q": "In the Job Characteristics Model, autonomy leads to ______.", "o": ["a lower growth-need strength", "knowledge of the actual results of the work", "experienced meaningfulness of the work", "experienced responsibility for outcomes of the work"], "a": 3, "w": "自己決定怎麼做，就覺得自己要負責。autonomy 對應 responsibility。"}, {"c": 4, "k": "JCM：意義", "q": "Which core job dimension does NOT contribute to the experienced meaningfulness of work?", "o": ["Task significance", "Feedback", "Task identity", "Skill variety"], "a": 1, "w": "名稱裡有 skill 或 task 的三個對應意義。feedback 對應的是知道成果。"}, {"c": 4, "k": "JCM：成長需求", "q": "According to the Job Characteristics Model, enriched jobs work best for employees who have ______.", "o": ["an external referent", "a strong need for affiliation", "a strong growth need", "a high level of absenteeism"], "a": 2, "w": "growth-need strength（成長需求強度）越強，工作特性帶來的效果越明顯。"}, {"c": 4, "k": "工作再設計", "q": "A manager lets employees plan their own work and make decisions that only managers used to make. This job redesign action mainly increases ______.", "o": ["autonomy", "feedback", "skill variety", "task significance"], "a": 0, "w": "把主管的決定權往下給員工，是 expand jobs vertically，提升的是 autonomy。"}, {"c": 4, "k": "motivators", "q": "Which of the following is a motivator in Herzberg's theory?", "o": ["Job security", "Salary", "Recognition", "Company policy"], "a": 2, "w": "recognition 來自工作本身，是 motivator。salary、security、company policy 都是 hygiene factors。"}, {"c": 4, "k": "hygiene factors", "q": "According to Herzberg, when hygiene factors are adequate, employees will be ______.", "o": ["not dissatisfied, but not necessarily motivated", "dissatisfied, but still highly motivated", "highly motivated and fully satisfied", "motivated only if their salary is increased again"], "a": 0, "w": "hygiene factors 做好，只能讓員工「不再不滿」，不會帶來動力。要激勵得靠 motivators。"}, {"c": 4, "k": "need for achievement", "q": "In a ring-toss game, where would a person with a high need for achievement most likely stand?", "o": ["So far away that success is almost pure luck", "Wherever the other players tell him to stand", "Where success is possible but not certain", "Right next to the target, so he cannot miss"], "a": 2, "w": "高 nAch 的人喜歡難度適中的挑戰。站太近沒有成就感，站太遠只能靠運氣。"}, {"c": 4, "k": "need for power", "q": "Victor wants to make others behave in ways they would not have behaved otherwise. He is high in the need for ______.", "o": ["affiliation", "security", "achievement", "power"], "a": 3, "w": "想影響別人的行為，是 need for power（nPow）。affiliation 是想要友好的關係。"}, {"c": 4, "k": "referent", "q": "Jason compares his pay and workload with those of a friend who does the same job at another company. In equity theory, the friend is Jason's ______.", "o": ["referent", "hygiene factor", "free rider", "in-group member"], "a": 0, "w": "拿來比較公不公平的對象，就是 referent，可以是別人、制度或自己。"}, {"c": 4, "k": "valence", "q": "Workers can reach the target and will surely get extra vacation days, but they would rather have cash, so they do not try harder. Which link is weak?", "o": ["Equity (comparison with a referent)", "Expectancy (effort–performance)", "Valence (attractiveness of reward)", "Instrumentality (performance–reward)"], "a": 2, "w": "做得到，也拿得到，但不想要這個獎勵，所以是 valence。如果是「拿不到」，才是 instrumentality。"}, {"c": 5, "k": "self-confidence", "q": "Followers believe in the leader's goals and decisions because she shows no self-doubt. Which leadership trait does she show?", "o": ["Honesty and integrity", "Self-confidence", "Desire to lead", "Proneness to guilt"], "a": 1, "w": "不懷疑自己，讓別人相信她的決定，是 self-confidence。"}, {"c": 5, "k": "proneness to guilt", "q": "A leader feels bad when he lets his team down, and this gives him a strong sense of responsibility for others. Which leadership trait is this?", "o": ["Job-relevant knowledge", "Drive", "Proneness to guilt", "Extraversion"], "a": 2, "w": "容易內疚，所以對別人有強烈責任感，是 proneness to guilt。"}, {"c": 5, "k": "supportive leader", "q": "A leader is friendly and shows concern for the needs of her followers. In path-goal theory, she is ______.", "o": ["supportive", "directive", "achievement-oriented", "participative"], "a": 0, "w": "友善、關心需求，是 supportive。participative 是決定前先問大家意見。"}, {"c": 5, "k": "directive leader", "q": "A leader tells followers what is expected, schedules the work, and explains how to do each task. In path-goal theory, he is ______.", "o": ["supportive", "participative", "achievement-oriented", "directive"], "a": 3, "w": "交代期望、安排時程、說明做法，是 directive。"}, {"c": 5, "k": "path-goal 的假設", "q": "What does House's path-goal theory assume about leaders?", "o": ["They are born with all eight traits", "They should treat every follower as out-group", "They are flexible and can change their style", "They cannot change their style"], "a": 2, "w": "House 認為領導者有彈性，可以依情境換風格。認為領導者改不了風格的是 Fiedler。"}, {"c": 5, "k": "transformational leader", "q": "A leader pays attention to each follower's development and helps people look at old problems in new ways. This is a ______ leader.", "o": ["directive", "transformational", "transactional", "traditional"], "a": 1, "w": "關心個人發展、帶來新觀點，是 transformational。transactional 是用獎勵換績效。"}, {"c": 5, "k": "credibility", "q": "Followers judge a leader to be honest, competent, and able to inspire. This judgment is about the leader's ______.", "o": ["instrumentality", "credibility", "line authority", "empowerment"], "a": 1, "w": "honest、competent、inspire 三個字一起出現，就是 credibility。"}, {"c": 6, "k": "information overload", "q": "Tina receives far more reports than she is able to read and process. She is experiencing ______.", "o": ["conformity", "jargon", "information overload", "the grapevine"], "a": 2, "w": "資訊量超過處理能力，是 information overload。"}, {"c": 6, "k": "jargon", "q": "Which sentence contains jargon that most customers would not understand?", "o": ["\"Flush the DNS cache and check the subnet mask.\"", "\"Please turn the computer off and on again.\"", "\"Our store opens at nine in the morning.\"", "\"Your order will arrive on Friday.\""], "a": 0, "w": "DNS cache 和 subnet mask 是資訊業的專業術語，外行人聽不懂，所以是 jargon。"}, {"c": 6, "k": "active listening", "q": "To listen actively, a manager should avoid ______.", "o": ["making judgments too early", "trying to understand the full meaning", "letting the speaker finish", "asking questions about the message"], "a": 0, "w": "active listening 要避免太早下判斷（premature judgments）。發問、聽懂完整意思、讓對方說完，都是應該做的。"}, {"c": 7, "k": "concurrent control", "q": "Which of the following is an example of concurrent control?", "o": ["Counting the defects after production ends", "Reading customer reviews from last year", "Checking raw materials before production begins", "Correcting a worker while he is operating the machine"], "a": 3, "w": "while 表示正在進行，是 concurrent。before 是 feedforward，after 和 last year 是 feedback。"}, {"c": 7, "k": "feedforward control", "q": "A bus company inspects every bus before it leaves the station. Which statement is correct?", "o": ["This is concurrent control, which prevents problems", "This is feedforward control, which corrects past problems", "This is feedback control, which prevents problems", "This is feedforward control, which prevents problems"], "a": 3, "w": "出發前就檢查是 feedforward，目的是預防問題，所以是最理想的控制。"}, {"c": 7, "k": "feedback control", "q": "Which type of control takes place after the work is finished and focuses on output?", "o": ["Input control", "Feedback control", "Concurrent control", "Feedforward control"], "a": 1, "w": "工作完成後看產出，是 feedback control。feedforward 是在開始之前，看的是 input。"}],CH={"1": "人資與職權", "2": "團體與團隊", "3": "個人行為", "4": "激勵", "5": "領導", "6": "溝通", "7": "控制"},PG={"1": "ch07", "2": "ch09", "3": "ch10", "4": "ch11", "5": "ch12", "6": "ch13", "7": "ch14"},KEY='mgmt-final50b-v1',L='ABCD';
+const $=s=>document.querySelector(s),box=$('#quiz');
+let S={scope:'0',list:D.map((_,i)=>i),i:0,ans:{}};
+try{const t=JSON.parse(localStorage.getItem(KEY));if(t&&Array.isArray(t.list)&&t.list.length&&t.list.every(x=>D[x])&&t.i<=t.list.length)S=t}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function btn(x,f,p){const b=el('button','btn'+(p?' primary':''),x);b.type='button';b.addEventListener('click',f);return b}
+function start(list,scope){S={scope:scope,list:list,i:0,ans:{}};save();scopes();draw();}
+function scopes(){const w=$('#scope');w.textContent='';
+ const add=(v,x)=>{const b=btn(x,()=>start(D.map((_,i)=>i).filter(i=>v==='0'||String(D[i].c)===v),v));b.setAttribute('aria-pressed',String(S.scope===v));w.append(b)};
+ add('0','全部 50 題');Object.keys(CH).forEach(c=>add(c,'Ch'+c+' '+CH[c]))}
+const ok=i=>S.ans[i]===D[i].a;
+function draw(focus){box.textContent='';if(S.i>=S.list.length)return result(focus);
+ const id=S.list[S.i],q=D[id],done=S.ans[id]!==undefined,n=S.list.length;
+ const p=el('div','qprog');p.append(el('span','','第 '+(S.i+1)+' / '+n+' 題'),el('span','','答對 '+S.list.filter(ok).length+' 題'));
+ const bar=el('div','qbar'),f=el('div');f.style.width=((S.i+(done?1:0))/n*100)+'%';bar.append(f);
+ const t=el('p','qtext',q.q);t.lang='en';t.tabIndex=-1;t.style.outline='none';
+ const os=el('div','opts');
+ q.o.forEach((x,k)=>{const b=el('button','opt');b.type='button';const s=el('span','',x);s.lang='en';b.append(el('span','l',L[k]),s);
+  if(done){b.disabled=true;if(k===q.a)b.classList.add('right');else if(k===S.ans[id])b.classList.add('wrong')}
+  else b.addEventListener('click',()=>{S.ans[id]=k;save();draw();const nx=$('#next');if(nx)nx.focus({preventScroll:true});const fb=$('.fb');if(fb)fb.scrollIntoView({block:'nearest'})});
+  os.append(b)});
+ box.append(p,bar,el('p','meta','Ch'+q.c+' '+CH[q.c]),t,os);
+ if(done){const fb=el('div','fb');fb.setAttribute('role','status');const g=ok(id);fb.append(el('b',g?'ok':'no',g?'答對了。':'答錯，正確答案是 '+L[q.a]+'。'),document.createTextNode(' '+q.w));box.append(fb)}
+ const ft=el('div','foot');
+ if(S.i>0)ft.append(btn('上一題',()=>{S.i--;save();draw(true)}));
+ if(done){const b=btn(S.i===n-1?'看結果':'下一題',()=>{S.i++;save();draw(true)},true);b.id='next';ft.append(b)}
+ box.append(ft);if(focus)t.focus({preventScroll:true})}
+function result(focus){const n=S.list.length,g=S.list.filter(ok).length,bad=S.list.filter(i=>!ok(i));box.className='block result';
+ const h=el('h2','','測驗結果');h.tabIndex=-1;h.style.outline='none';box.append(h,el('p','big',g+' / '+n));
+ const tb=el('table','st');const hr=el('tr');['章節','答對','正確率'].forEach((x,i)=>{const e=el('th',i?'r':'',x);e.scope='col';hr.append(e)});tb.append(hr);
+ Object.keys(CH).forEach(c=>{const l=S.list.filter(i=>D[i].c==c);if(!l.length)return;const r=l.filter(ok).length,pc=Math.round(r/l.length*100);const tr=el('tr',pc<60?'low':'');const td=el('td'),a=el('a','','Ch'+c+' '+CH[c]);a.href=PG[c]+'.html';td.append(a);tr.append(td,el('td','r',r+' / '+l.length),el('td','r',pc+'%'));tb.append(tr)});
+ box.append(tb);
+ const ft=el('div','foot');
+ if(bad.length)ft.append(btn('只重做錯的 '+bad.length+' 題',()=>start(bad,'x'),true));
+ ft.append(btn('重新開始',()=>start(D.map((_,i)=>i),'0')));
+ const cp=btn('複製成績和錯題',async()=>{const t='總複習第二回結果：'+g+'/'+n+'。'+(bad.length?'錯題：'+bad.map(i=>'第 '+(i+1)+' 題 '+D[i].k+'，選了 '+D[i].o[S.ans[i]]+'，正確是 '+D[i].o[D[i].a]).join('；')+'。請解釋我錯在哪裡。':'全部答對。');
+  try{await navigator.clipboard.writeText(t);cp.textContent='已複製，貼給 Claude 就可以'}catch(e){const a=el('textarea');a.value=t;a.readOnly=true;a.rows=5;a.style.cssText='width:100%;margin-top:10px;font:inherit';ft.after(a);a.select();cp.textContent='請手動複製下面的文字'}});
+ ft.append(cp);box.append(ft);
+ if(bad.length){const h3=el('h3','','錯題整理');h3.style.marginTop='24px';const wl=el('div','wlist');bad.forEach(i=>{const q=D[i],w=el('div','w');w.append(el('div','qq',(i+1)+'. '+q.q),el('div','tt','你選的：'+q.o[S.ans[i]]),el('div','aa','正確答案：'+q.o[q.a]),el('div','tt',q.w));wl.append(w)});box.append(h3,wl)}
+ if(focus)h.focus({preventScroll:true});scrollTo(0,0)}
+scopes();draw();
+</script>
+</body>
+</html>
